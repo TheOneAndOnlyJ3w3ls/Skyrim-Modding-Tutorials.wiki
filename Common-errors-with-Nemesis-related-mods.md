@@ -1,0 +1,19 @@
+# Nemesis ERROR(6002)
+If when you run Nemesis, you get an error message mentioning 6002 error, the issue is likely due to your antivirus being overzealous.
+Add the nemesis patcher to your antivirus’ exclusions. If it is already there, try deleting the rule and adding it again.
+
+If it doesn’t work, try disabling your antivirus temporarily to see if the issue is solved.
+
+
+# T-posing ingame
+This is most often due to a missing requirement, more often than not Dynamic Animation Replacer.
+
+
+# I've done everything correctly and I still T-pose ingame (MO2 specific)
+It may be because the path to your Nemesis executable is too long. This unfortunately is a Windows limitation, and if you left the default base folder for MO2 (in your AppData), the path will be very long.
+Try to find out the length of the path to the Nemesis executable: just copy it from the configuration window, paste it in Notepad++ or Word for example, you can then find out how many characters the path is. If it is close to 200 characters, you will have issues generating the behaviour files with Nemesis.
+The solution here is simple: you have to shorten the path to Nemesis.
+You can do this 2 ways:
+1. Rename the "Project New Reign - Nemesis Unlimited Behavior Engine" mod in MO2 to something shorter (simply "Nemesis" for example). This should be good enough in most cases...
+2. Move the MO2 base folder closer to the root of the drive.
+This is a little more complex, but still quite easy to do. 

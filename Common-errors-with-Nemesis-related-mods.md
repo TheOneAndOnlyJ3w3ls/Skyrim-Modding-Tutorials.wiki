@@ -1,3 +1,25 @@
+# GENERAL NOTE ABOUT GAME VERSIONS
+Skyrim SE = 1.5.97
+Skyrim AE = 1.6.x, even if you don't have the Anniversary DLC content
+You need to get mods that match your game version. On AE, check the mod page to find out if the mod is compatible with AE. 
+If not, check the Requirements section on the nexus page in the "Mods that require this file". Look for NG or AE versions of the mods. 
+IF NONE EXIST: DON'T PERSTER THE AUTHOR FOR AN UPDATE, IT IS POINTLESS AND COUNTER PRODUCTIVE
+
+
+### Skyrim SE
+-SKSE version: 2.0.20
+-DAR version: 1.1.0 in old files
+
+### Skyrim AE 1.6.353
+-SKSE version: 2.1.5
+-DAR version: 1.1.2 in old files
+
+### Skyrim AE 1.6.640
+-SKSE version: 2.2.3
+-DAR version: 1.1.3 (latest)
+
+
+
 # Nemesis ERROR(6002)
 If when you run Nemesis, you get an error message mentioning 6002 error, the issue is likely due to your antivirus being overzealous.
 Add the nemesis patcher to your antivirus’ exclusions. If it is already there, try deleting the rule and adding it again.

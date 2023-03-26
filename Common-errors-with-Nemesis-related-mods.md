@@ -5,19 +5,22 @@ You need to get mods that match your game version. On AE, check the mod page to 
 If not, check the Requirements section on the nexus page in the "Mods that require this file". Look for NG or AE versions of the mods. 
 IF NONE EXIST: DON'T PERSTER THE AUTHOR FOR AN UPDATE, IT IS POINTLESS AND COUNTER PRODUCTIVE
 
+As of 26/03/2023, the only valid choices for game versions are: 
 
-### Skyrim SE
+### Skyrim SE 1.5.97
+This still remains the most supported version, safest from further updates by bethesda breaking everything again
 -SKSE version: 2.0.20
--DAR version: 1.1.0 in old files
+-DAR version: 1.1.0 (in old files)
 
 ### Skyrim AE 1.6.353
+Most supported AE version
 -SKSE version: 2.1.5
--DAR version: 1.1.2 in old files
+-DAR version: 1.1.2 (in old files)
 
 ### Skyrim AE 1.6.640
+It's getting there, most mods are getting ported now to it.
 -SKSE version: 2.2.3
 -DAR version: 1.1.3 (latest)
-
 
 
 # Nemesis ERROR(6002)

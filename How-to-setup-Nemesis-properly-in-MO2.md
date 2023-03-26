@@ -36,6 +36,6 @@ Click on Update Engine, and then Launch Nemesis Behavior Engine.
 
 
 Final notes:
--From now on, anytime Nemesis runs, it will generate files in that "Nemesis Output" mod. This is where you will also find the cache.
--Remember to keep this new Nemesis Output mod very low in your load order, after every animation mod (it can be placed directly above Overwrite to be fully sure)
+* From now on, anytime Nemesis runs, it will generate files in that "Nemesis Output" mod. This is where you will also find the cache.
+* Remember to keep this new Nemesis Output mod very low in your load order, after every animation mod (it can be placed directly above Overwrite to be fully sure)
 

@@ -50,7 +50,7 @@ This is a little more complex, but still quite easy to do.
 
 ![image](https://user-images.githubusercontent.com/127792510/227806205-f0a61c06-f603-4b20-a16d-316e059b5fa7.png)
 
-**IMPORTANT: OPEN THAT PATH AND KEEP THE EXPLORER WINDOW OPEN!!! **
+**IMPORTANT**: OPEN THAT PATH AND KEEP THE EXPLORER WINDOW OPEN!!! 
 
 2. Change it to something simpler, for example like this:
 ![image](https://user-images.githubusercontent.com/127792510/227806055-971df714-dca0-4b84-a962-51ef7bee4965.png)

@@ -1,5 +1,3 @@
-Welcome to the Nemesis-tutorial wiki!
-
 How to setup Nemesis properly in MO2:
 1. Right click > All mods > Create empty mod. 
 

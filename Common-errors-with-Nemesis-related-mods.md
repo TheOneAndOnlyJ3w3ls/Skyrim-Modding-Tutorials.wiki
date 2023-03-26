@@ -1,5 +1,7 @@
 # GENERAL NOTE ABOUT GAME VERSIONS
+
 Skyrim SE = 1.5.97
+
 Skyrim AE = 1.6.x, even if you don't have the Anniversary DLC content
 
 You need to get mods that match your game version. On AE, check the mod page to find out if the mod is compatible with AE. 

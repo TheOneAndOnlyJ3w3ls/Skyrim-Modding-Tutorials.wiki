@@ -27,6 +27,18 @@ It's getting there, most mods are getting ported now to it.
 * DAR version: 1.1.3 (latest)
 
 
+# GENERAL TROUBLESHOOTING TIP
+Clear the Nemesis cache and run Nemesis again. 
+The cache location is dependent on your mod manager.
+### MO2: 
+If you set it up properly with a dedicated mod to receive the Nemesis output, it will be in your Nemesis Output mod.
+
+If setup incorrectly, I would recommend following every step of the [How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2) page. If you somehow refuse to do that, it's in your Overwrite, Nemesis_engine/cache.
+
+### Vortex
+Check your Skyrim Data folder, it will be in Nemesis_engine/cache.
+
+
 # Nemesis ERROR(6002)
 If when you run Nemesis, you get an error message mentioning 6002 error, the issue is likely due to your antivirus being overzealous.
 Add the nemesis patcher to your antivirus’ exclusions. If it is already there, try deleting the rule and adding it again.

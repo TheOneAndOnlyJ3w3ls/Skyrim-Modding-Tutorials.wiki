@@ -40,11 +40,18 @@ Check your Skyrim Data folder, it will be in Nemesis_engine/cache.
 
 
 # Nemesis ERROR(6002)
-If when you run Nemesis, you get an error message mentioning 6002 error, the issue is likely due to your antivirus being overzealous.
+Method #1: If when you run Nemesis, you get an error message mentioning 6002 error, the issue is likely due to your antivirus being overzealous.
 Add the nemesis patcher to your antivirus’ exclusions. If it is already there, try deleting the rule and adding it again.
 
 If it doesn’t work, try disabling your antivirus temporarily to see if the issue is solved.
 
+Method #2: Run Nemesis in compatibility mode
+1. Close Nemesis Engine completely.
+2. Navigate to your Nemesis Engine executable file.
+3. Right click > Properties
+4. Go to the Compatibility tab
+5. Run this program in compatibility mode for Windows 7 or 8. Save and close the window
+7. Run Nemesis again
 
 # T-posing ingame
 This is most often due to a missing requirement, more often than not Dynamic Animation Replacer.

@@ -15,16 +15,21 @@ As of 26/03/2023, the only valid choices for game versions are:
 This still remains the most supported version, safest from further updates by bethesda breaking everything again
 * SKSE version: 2.0.20
 * DAR version: 1.1.0 (in old files)
+* Address Library version: 2.0
+
 
 ### Skyrim AE 1.6.353
 Most supported AE version
 * SKSE version: 2.1.5
 * DAR version: 1.1.2 (in old files)
+* Address Library version: 8.0
+
 
 ### Skyrim AE 1.6.640
 It's getting there, most mods are getting ported now to it.
 * SKSE version: 2.2.3
 * DAR version: 1.1.3 (latest)
+* Address Library version: 8.0
 
 
 # GENERAL TROUBLESHOOTING TIP

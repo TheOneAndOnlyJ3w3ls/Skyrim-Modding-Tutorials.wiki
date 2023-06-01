@@ -13,14 +13,16 @@ How to setup Nemesis properly in MO2:*
 ![image](https://user-images.githubusercontent.com/127792510/227802306-e4683191-ad93-4b3e-ad3a-4911466bf52e.png)
 
 
-3. **IF NEMESIS IS ALREADY CONFIGURED AS AN EXECUTABLE**: In the drop-down of executables in MO2, click on < Edit... > and select Nemesis.
-
-![image](https://user-images.githubusercontent.com/127792510/227802325-3364643c-e89f-43bc-a3bf-bc25368a3280.png)
-
-**IF NEMESIS IS NOT YET ADDED AS AN EXECUTABLE**: click on the + > Add from file, and navigate to the nemesis executable in your MO2 mods folder
+3. **IF NEMESIS IS NOT YET ADDED AS AN EXECUTABLE**: click on the + > Add from file, and navigate to the nemesis executable in your MO2 mods folder
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/assets/127792510/9c3f00ba-3d91-4c19-bd0a-f32fb8edb50a)
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/assets/127792510/4c7f8739-86c5-41dd-a3b9-93c5ef3bb718)
+
+
+**IF NEMESIS WAS ALREADY CONFIGURED AS AN EXECUTABLE**: In the drop-down of executables in MO2, click on < Edit... > and select Nemesis.
+
+![image](https://user-images.githubusercontent.com/127792510/227802325-3364643c-e89f-43bc-a3bf-bc25368a3280.png)
+
 
 
 4. Select "Create files in mod instead of overwrite", and select your newly created mod in the drop-down

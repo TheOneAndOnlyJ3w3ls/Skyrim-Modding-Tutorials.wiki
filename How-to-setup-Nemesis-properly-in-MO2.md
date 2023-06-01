@@ -1,4 +1,5 @@
-How to setup Nemesis properly in MO2:
+How to setup Nemesis properly in MO2:*
+
 0. If not installed yet, install Nemesis as a mod. https://www.nexusmods.com/skyrimspecialedition/mods/60033
 
 

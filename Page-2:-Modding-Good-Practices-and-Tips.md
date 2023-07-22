@@ -23,6 +23,10 @@ Have a read here: https://www.nexusmods.com/skyrimspecialedition/articles/4514
 
 Here is an explanation for which plugins can be ESLified: https://www.youtube.com/watch?v=g_urrHrGQOY
 
+Read this guide on nexus on the matter:
+https://www.nexusmods.com/skyrimspecialedition/mods/21618
+
+
 ### Ruddy88's ESLify
 This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 
 
@@ -31,13 +35,15 @@ Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/wa
 Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
+### ESLify Everything 
+https://www.nexusmods.com/skyrimspecialedition/mods/75248
+
 ## 3. ABOUS FNIS AND NEMESIS
 Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
 
 Remove all traces of FNIS and of its output, and move on to Nemesis.
 
 Here is how Nemesis should be installed: https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2
-
 
 
 ## 4. ABOUT HDT-SMP

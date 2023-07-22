@@ -118,10 +118,13 @@ You will have to learn how to create custom rules, so that LOOT sorts some speci
 
 ## 6. LEARN THE TOOLS OF THE TRADE
 This will help you immensely in conflict resolution and debugging your game.
+
+
 ### 6.1 xEdit/SSEEdit
 This is one of the most useful tool you will need. 
-Installation and setup: https://www.youtube.com/watch?v=wA5IlESvtCM
+Here is Gamerpoet's Tutorial: https://moddingmyway.com/xedit/
 
+Installation and setup: https://www.youtube.com/watch?v=wA5IlESvtCM
 
 ### 6.2 Wrye Bash
 

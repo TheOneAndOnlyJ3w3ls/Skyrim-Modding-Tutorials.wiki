@@ -14,6 +14,7 @@ Option 3: Get a copy of a downgraded Skyrim version 1.5.97 (I personally keep a 
 * Download SKSE for version 1.5.97 and all tools you require for grass cache generation
 * In MO2, go to Settings > Paths > Managed game and choose the exe of the newly created game folder. MO2 will restart.
 
+***
 
 ### Step 2: Get all the bare minimum mods you need for grass caching on SE
 
@@ -40,6 +41,7 @@ You may want these mods too (optional):
 
 **Tip**: create a new separator for those mods. Name it clearly, make it clear these are only for grass caching and not to be used for your regular playthrough on AE.
 
+***
 
 ### Step 3: Copy/clone your MO2 AE profile to another one, name it Grass Caching
 * In MO2 it's as easy as Profile, <Mange...>, Copy
@@ -54,6 +56,7 @@ You may want these mods too (optional):
 
 Note: grass mods must match your AE modlist or you'll not see the correct grasses
 
+***
 
 ### Step 5: Get Worldspaces information for grass (check NGIO mod for instructions)
 * Install Worldspaces with Grass SSEEdit Script for No Grass In Objects
@@ -64,6 +67,7 @@ https://www.nexusmods.com/skyrimspecialedition/mods/55152
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/assets/127792510/966e8723-14d5-411e-9a5c-99118bab6182)
 
+***
 
 ### Step 6: Precache Grass with NGIO (see NGIO for instructions)
 * Run LOOT
@@ -73,7 +77,7 @@ https://www.nexusmods.com/skyrimspecialedition/mods/55152
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/assets/127792510/d9e15e3d-a2f9-49d2-b520-c178c6fcf30e)
 
-
+***
 
 ### Step 7: Switch back to your Skyrim AE 1.6+
 

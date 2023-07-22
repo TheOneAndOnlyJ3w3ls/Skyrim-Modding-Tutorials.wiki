@@ -8,6 +8,9 @@ Option 1: Use this mod to switch between AE and SE easily
 https://www.nexusmods.com/skyrimspecialedition/mods/58271
 
 Option 2: Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it. Downgrade to 1.5.97 **with best of both worlds**.
+Here is the direct link to the correct version:
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=318087&nmm=0&game_id=1704
+
 
 Option 3: Get a copy of a downgraded Skyrim version 1.5.97 (I personally keep a separate, clean, untouched game folder in version 1.5.97 just for that) 
 * Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it, I chose to install a new game folder somewhere else in version 1.5.97

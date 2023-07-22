@@ -104,7 +104,11 @@ This goes in tandem with the previous point. Your overwrite folder should be emp
 ***
 
 ## 5. USE LOOT TO SORT PLUGINS (WITH CUSTOM RULES)
-Use LOOT for proper sorting of plugins. However, do note that LOOT will make a few mistakes, especially if your plugins list goes up in the few hundreds/in the thousands. 
+Use LOOT for proper sorting of plugins. 
+
+Here is a very good guide for it: https://www.youtube.com/watch?v=fyvwslyKiog
+
+However, do note that LOOT will make a few mistakes, especially if your plugins list goes up in the few hundreds/in the thousands. 
 
 You will have to learn how to create custom rules, so that LOOT sorts some specific stuff properly (for example: Northern Road patches). Always double-check the load order after sorting with LOOT. If you see mods sorted incorrectly, you can force plugins to get sorted correctly
 
@@ -114,6 +118,8 @@ You will have to learn how to create custom rules, so that LOOT sorts some speci
 This will help you immensely in conflict resolution and debugging your game.
 ### 6.1 xEdit/SSEEdit
 This is one of the most useful tool you will need. 
+Installation and setup: https://www.youtube.com/watch?v=wA5IlESvtCM
+
 
 ### 6.2 Wrye Bash
 
@@ -134,10 +140,18 @@ A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that b
 
 
 ### 6.7 EasyNPC
+Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls.
+https://www.nexusmods.com/skyrimspecialedition/mods/52313
+
+Here is its wiki detailing how to use it:
+https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home
 
 
 ### 6.8 DynDOLOD
 
+https://www.youtube.com/watch?v=encZYHEeQrQ
+
+Here is the official manual for it: https://dyndolod.info/
 
 ### 6.7 ...
 

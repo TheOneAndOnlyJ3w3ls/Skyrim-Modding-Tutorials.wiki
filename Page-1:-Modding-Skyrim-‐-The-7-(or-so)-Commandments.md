@@ -69,9 +69,13 @@ You can then use this in modwatchto share that when needed: https://modwat.ch/
 
 ### 3.5 Has a Number of Helpful Plugins
 MO2 has some very neat plugins to help on your modding journey.
-* Grass precache: see 
-* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
-* Crash Log Viewer (only for Crash Logger, not .Net Script Framework)
+* Grass precache: see No Grass in Objects mod page
+https://www.nexusmods.com/skyrimspecialedition/mods/42161
+* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... https://www.nexusmods.com/skyrimspecialedition/mods/31720/
+* Crash Log Viewer (only for Crash Logger, not .Net Script Framework): easily access your crash logger logs
+https://www.nexusmods.com/skyrimspecialedition/mods/66743
+* Conflict Deleter: Remove all overridden files from your modlist, to gain space
+https://github.com/LostDragonist/MO2-Plugins
 
 
 ***

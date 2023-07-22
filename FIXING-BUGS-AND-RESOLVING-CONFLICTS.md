@@ -1,7 +1,4 @@
-# CONFLICT RESOLUTION
-Overall, if you are well organised, you should have no trouble finding out the cause of conflicts. Here are a few pointers:
-
-## GENERIC TOOLS NEEDED
+# GENERIC TOOLS NEEDED
 * More Informative Console is going to be your best friend ingame, it can point you to the right ESP or mesh/texture
 * Outside the game, MO2's Conflicts tab will help you loads. Double click on the mod and go to the conflicts tab to see all the files that have a conflict with other mods. You will be using that a lot. You are also able to hide files here (right click > hide), to make the conflict disappear
 * You will want to learn about xEdit (also called SSEEdit) for resolution of conflicts within ESPs
@@ -11,8 +8,11 @@ If you don't know how to get one, install either:
 * on Skyrim 1.6.640 (AE): https://www.nexusmods.com/skyrimspecialedition/mods/59818
 * on Skyrim 1.5.97 (SE): the mod above or .Net Script Framework (https://www.nexusmods.com/skyrimspecialedition/mods/21294)
 
-If you don't know how to read it, you can always post it on the various help forums or discord servers around, or on the mod bug page if you know a bug is caused by a specific mod. Reminder: be kind and respectful!
+If you don't know how to read it, you can always post it on the various help forums or discord servers around, or on the mod bug page if you know a bug is caused by a specific mod. **Reminder: be kind and respectful!**
 
+
+# CONFLICT RESOLUTION
+Overall, if you are well organised, you should have no trouble finding out the cause of conflicts. Here are a few pointers:
 
 ## LANDSCAPE SEAMS - GENERIC PROCESS
 
@@ -25,5 +25,12 @@ If you don't know how to read it, you can always post it on the various help for
 7. Create a rule in LOOT.
 
 
-## 
+## PURPLE TEXTURES
+Purple textures are a result of a file conflict or a plugin conflict.
+
+1. Use More Informative Console ingame, see if you can select the object. If you can, it will point you to the object, and will show you the offending mesh and the textures, as well as which ESP modified the object last.
+It will also give you the RefID.
+
+2. Lookup the files in the Data tab in MO2. 
+
 

@@ -43,7 +43,7 @@ Anyone who knows how to mod will recommend Mod Organiser 2 (MO2) over Vortex for
 MO2 can also be fully integrated with the nexus, allowing you to download mods directly in its download folder, and installing.
 
 Good news, moving from Vortex to MO2 can be simplified greatly using this new tool!
-https://www.nexusmods.com/skyrimspecialedition/mods/87160
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/87160)
 
 
 There are several reasons why MO2 is better:
@@ -52,7 +52,7 @@ There are several reasons why MO2 is better:
 ### 3.0 Does Not Touch Your Skyrim Folders
 MO2 does not place files directly in your Skyrim Data folder. As such, you will NEVER have to reinstall Skyrim because of a mod messing up in there.
 
-https://www.youtube.com/watch?v=Ksp_yPq637s
+[Tutorial by Gamerpoet](https://www.youtube.com/watch?v=Ksp_yPq637s)
 
 ### 3.1 Easier Conflict Resolution
 It allows for a more granular control over conflicts. It provides a clear interface for conflicts management, much clearer than Vortex's quite frankly very confusing visual map... 
@@ -72,14 +72,15 @@ You can then use this in modwatchto share that when needed: https://modwat.ch/
 ### 3.5 Has a Number of Helpful Plugins
 MO2 has some very neat plugins to help on your modding journey.
 * Grass precache: see No Grass in Objects mod page
-https://www.nexusmods.com/skyrimspecialedition/mods/42161
-* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... https://www.nexusmods.com/skyrimspecialedition/mods/31720/
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/42161)
+* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/31720)
 * Crash Log Viewer (only for Crash Logger, not .Net Script Framework): easily access your crash logger logs
-https://www.nexusmods.com/skyrimspecialedition/mods/66743
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/66743)
 * Conflict Deleter: Remove all overridden files from your modlist, to gain space
-https://github.com/LostDragonist/MO2-Plugins
+[Github page](https://github.com/LostDragonist/MO2-Plugins)
 * Set CPU Affinity: Automatically calculates and sets the CPU affinity for Skyrim Priority SE AE
-https://www.nexusmods.com/skyrimspecialedition/mods/94636?
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/94636)
 
 ***
 
@@ -109,7 +110,7 @@ This goes in tandem with the previous point. Your overwrite folder should be emp
 ## 5. USE LOOT TO SORT PLUGINS (WITH CUSTOM RULES)
 Use LOOT for proper sorting of plugins. 
 
-Here is a very good guide for it: https://www.youtube.com/watch?v=fyvwslyKiog
+Here is a very good guide for it: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=fyvwslyKiog)
 
 However, do note that LOOT will make a few mistakes, especially if your plugins list goes up in the few hundreds/in the thousands. 
 
@@ -123,18 +124,22 @@ This will help you immensely in conflict resolution and debugging your game.
 
 ### 6.1 xEdit/SSEEdit
 This is one of the most useful tool you will need. 
+[Download link](https://github.com/TES5Edit/TES5Edit/releases/tag/xedit-4.0.4c)
+
 Here is Gamerpoet's Tutorial: https://moddingmyway.com/xedit/
 
-Installation and setup: https://www.youtube.com/watch?v=wA5IlESvtCM
+Installation and setup: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=wA5IlESvtCM)
 
 ### 6.2 Wrye Bash
 Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
+
 I would recommend using it mainly, even exclusively, for the leveled lists.
+
 
 ### 6.3 Cathedral Asset optimizer (CAO)
 An automation tool used to optimize BSAs, meshes, textures and animations. It is a very helpful tool, here is an extract of the mod page on its features:
 
-https://www.nexusmods.com/skyrimspecialedition/mods/23316
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/23316)
 
 General :
 All optimization options can be performed on just a single mod or multiple mods at once
@@ -162,7 +167,7 @@ Convert Skyrim Legendary Edition animations to work with Special Edition
 ### 6.4 BSA Extractor
 A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. 
 
-https://www.nexusmods.com/skyrimspecialedition/mods/974
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/974)
 
 
 Note that MO2 has a built-in way to do that:
@@ -175,27 +180,33 @@ enabling this will enable a prompt upon installing mods with BSAs to extract the
 ### 6.5 BethINI
 Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
 
-https://www.nexusmods.com/skyrimspecialedition/mods/4875
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4875)
 
 Here is a great guide to set it up:
 https://stepmodifications.org/wiki/SkyrimSE:2.2.0#BethINI_Setup
 
 
 ### 6.6 Bodyslide and Outfit Studio
+An easy to use tool for customizing bodies and outfits, creating new bodies and outfits, and converting outfits between body types.
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201)
+
+This tool is mainly used to conform armours to your character's body shape.
+
+Here is the official wiki for it: [Official WIKI](https://github.com/ousnius/BodySlide-and-Outfit-Studio/wiki/Guides-and-Documentation)
 
 
 ### 6.7 EasyNPC
 Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls.
-https://www.nexusmods.com/skyrimspecialedition/mods/52313
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/52313)
 
 Here is its wiki detailing how to use it:
-https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home
+[Official WIKI](https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home)
 
 
 ### 6.8 DynDOLOD
 The best tool to enhance your long distance visuals.
 
-Here is a great video guide by Gamerpoet on it: https://www.youtube.com/watch?v=encZYHEeQrQ
+Here is a great video guide: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=encZYHEeQrQ)
 
 Here is the official manual for DynDOLOD: https://dyndolod.info/
 
@@ -204,6 +215,7 @@ Here is the official manual for DynDOLOD: https://dyndolod.info/
 One of the greatest tools, it can patch your entire modlist. 
 
 A basic guide on using Synthesis is available [here](https://github.com/Mutagen-Modding/Synthesis)
+
 Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
 
 

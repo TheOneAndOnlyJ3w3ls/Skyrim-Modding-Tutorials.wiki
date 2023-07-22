@@ -42,6 +42,11 @@ MO2 allows you to sort by priority, which allows a clearer understanding of whic
 MO2 provides a lot of easily accessible options to filter your mod list, including filtering out by mods containing SKSE plugins, etc
 You 
 
+### EXPORTING YOUR MODLIST AND LOAD ORDER
+MO2 has an export function for your modlist.
+You can then use this in modwatchto share that when needed: https://modwat.ch/ 
+
+
 ## 4. STAY ORGANISED
 ### USE SEPARATORS
 
@@ -62,28 +67,100 @@ Apply the same logic as above for all of your tools, the goal is to declutter yo
 This goes in tandem with the previous point. Your overwrite folder should be empty or near empty. You can create an output mod for all mod settings or MCM config files that are generated at runtime (those will appear in overwrite too).
 
 
-## USE LOOT TO SORT PLUGINS (WITH CUSTOM RULES)
+## 5. USE LOOT TO SORT PLUGINS (WITH CUSTOM RULES)
 Use LOOT for proper sorting of plugins. However, do note that LOOT will make a few mistakes, especially if your plugins list goes up in the few hundreds/in the thousands. 
 
 You will have to learn how to create custom rules, so that LOOT sorts some specific stuff properly (for example: Northern Road patches). Always double-check the load order after sorting with LOOT. If you see mods sorted incorrectly, you can force plugins to get sorted correctly
 
 
-## 6. RESPECT MOD AUTHORS (AND HELPFUL PEOPLE)
+## 6. LEARN THE TOOLS OF THE TRADE
+This will help you immensely in conflict resolution and debugging your game.
+### xEdit/SSEEdit
+
+
+### Wrye Bash
+
+
+### Root Builder (optional)
+
+
+## 7. RESPECT MOD AUTHORS (AND HELPFUL PEOPLE)
 One very annoying and quite appalling trend is the entitlement and rudeness of mod users towards mod authors. You are NOT entitled to any support, you are NOT entitled to a second of their time. If a mod does not work as you expect, be kind, be polite, and be helpful towards the mod author. Treat them with respect, as they often have put a lot of hours into creating mods, and shared them with you, most of the time free of charge. That comment also applies to paywalled mods, however! 
 
 
 # OTHER GOOD PRACTICES
+## Get mods for your game version
+With the Anniversary update, Bethesda caused a lot of confusion in the modding community, as it broke a lot of mods. While most have been ported/are now supported, there is still a lot of confusion between the game versions.
+
+Skyrim SE = 1.5.97
+
+Skyrim AE = 1.6.x, even if you don't have the Anniversary DLC content.
+
+You need to get mods that match your game version. On AE, check the mod page to find out if the mod is compatible with AE. 
+If not, check the Requirements section on the nexus page in the "Mods that require this file". Look for NG or AE versions of the mods.
+ 
+IF NONE EXIST: DON'T PERSTER THE AUTHOR FOR AN UPDATE, IT IS POINTLESS AND COUNTER PRODUCTIVE!
+
+
 ## Do not merge, ESLify
 Do not merge plugins. This is an outdated practice, and should only be used in extreme cases (massive amount of mods, in the several thousands) and only with mods you know won't ever update and don't have any dependency.
+
 Instead, use the process of ESLifying (flagging ESP files as ESL), so that they do not count towards the max of 254 ESP+ESM (you can have up to 4096 ESL plugins if I am not mistaken).
 
 Do note that not all plugins should be flagged ESL.
 
 
+## ABOUS FNIS AND NEMESIS
+Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
+
+Remove all traces of FNIS and of its output, and move on to Nemesis.
 
 
-# CONFLICT RESOLUTION IN MO2
-A few more words on conflict resolution: 
-* More Informative Console is your best friend ingame. 
-* Outside the game, MO2's Conflicts tab will help you loads. Double click on the mod and go to the conflicts tab to see all the files that have a conflict with other mods. You will be using that a lot. You are also able to hide files here (right click > hide), to make the conflict disappear 
+## ABOUT HDT-SMP
+Use Faster HDT-SMP (FSMP), not the original "HDT-SMP" mod. It is outdated, and fully replaced by FSMP. Older mods may list the old one as a requirement but don't worry, FSMP fully replaces it.
+
+However, a word of warning: using HDT-SMP will have an impact on your FPS, especially the more mods you install with SMP clothing or hair, and how many NPCs wear them around you.
+
+FSMP's download page is a little cluttered, but I would recommend getting version 1.50.9-rc1 or above (at the time of writing). This version has a significant improvement built-in, in that it will offload the calculations on another core than the main one Skyrim uses. This should help with performance in dense areas with high drawcalls on top.
+
+
+## ABOUT DAR AND OAR
+Just upgrade to Open Animation Replacer (OAR). 
+
+It is better than Dynamic Animation Replacer (DAR) in every way:
+* it is retro-compatible with all DAR mods
+* it has a user interface that allows you to view and edit animation conditions ingame, and view which animations play at any given time with an animation log.
+
+
+
+
+# CONFLICT RESOLUTION
+Overall, if you are well organised, you should have no trouble finding out the cause of conflicts. Here are a few pointers
+
+## GENERIC TOOLS
+A few words on conflict resolution: 
+* More Informative Console is going to be your best friend ingame, which can point you to the right ESP or mesh/texture
+* Outside the game, MO2's Conflicts tab will help you loads. Double click on the mod and go to the conflicts tab to see all the files that have a conflict with other mods. You will be using that a lot. You are also able to hide files here (right click > hide), to make the conflict disappear
 * You will want to learn about xEdit (also called SSEEdit) for resolution of conflicts within ESPs
+
+Install a Crash Logger.
+If you don't know how to get one, install either:
+* on Skyrim 1.6.640 (AE): https://www.nexusmods.com/skyrimspecialedition/mods/59818
+* on Skyrim 1.5.97 (SE): the mod above or .Net Script Framework (https://www.nexusmods.com/skyrimspecialedition/mods/21294)
+
+If you don't know how to read it, you can always post it on the various help forums or discord servers around, or on the mod bug page if you know a bug is caused by a specific mod. Reminder: be kind and respectful!
+
+
+## LANDSCAPE SEAMS - GENERIC PROCESS
+
+1. Find the cell in Modmapper https://modmapper.com/ (no need to load your modlist, just find the cell and click on it. It will give you the cell ID on the top left
+2. Load all your mods into xEdit.
+3. Lookup the formid of the cell (top left), and open the cell using the +
+4. Click on the landscape record inside the cell
+5. Check on the right hand side which mods modify it last. Try to figure out which mod should win the conflict.
+6. Load the mod below others (or create a patch if need be), and test ingame
+7. Create a rule in LOOT.
+
+
+## 
+

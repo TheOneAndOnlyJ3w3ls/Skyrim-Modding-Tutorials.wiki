@@ -69,8 +69,8 @@ There is a lot of confusion between the two. They are not one and the same.
 ### Grass Precache
 A grass precache (or grass cache) is something that must be generated using the tool on No Grass In Objects mod page. A Grass cache allows the game to read the grass on a file stored on the disk, rather than generating it on the fly as in vanilla Skyrim. As such, on its own, it allows gaining in stability (less stutter) when you change cells ingame, as reading the grass precache is faster than generating it on the fly.
 
-Grass Precache Tips:
-* Run at a smaller resolution, for faster generation
+Grass Precache Tips for faster generation:
+* Run at a smaller resolution
 * Make a duplicate of your MO2 profile and **enable only** your grass-related mods, your mods with worldspace edits and the bare minimum required to run the game. This will further improve the speed and stability of the grass generation.
 * Disable Complex Grass while generating. It is not necessary.
 

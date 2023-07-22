@@ -128,18 +128,57 @@ Here is Gamerpoet's Tutorial: https://moddingmyway.com/xedit/
 Installation and setup: https://www.youtube.com/watch?v=wA5IlESvtCM
 
 ### 6.2 Wrye Bash
-
+Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
+I would recommend using it mainly, even exclusively, for the leveled lists.
 
 ### 6.3 Cathedral Asset optimizer (CAO)
+An automation tool used to optimize BSAs, meshes, textures and animations. It is a very helpful tool, here is an extract of the mod page on its features:
+
+https://www.nexusmods.com/skyrimspecialedition/mods/23316
+
+General :
+All optimization options can be performed on just a single mod or multiple mods at once
+You can convert, optimize, and pack your entire mod install into BSAs with a single click!
+Each option is independently configurable
+
+BSAs :
+Backup and extract old BSAs before processing, preserving existing loose files
+Existing loose assets can be added to the archives during repack
+Delete backups to save space
+
+Textures :
+Convert unsupported TGA files to DDS format
+Ddetect and convert unsupported DDS formats to useable ones
+Convert uncompressed DDS files to BC7, the highest quality compression Skyrim utilizes
+
+Meshes :
+Optimize both normal and headpart meshes
+Detect headparts and automatically apply the correct settings
+
+Animations :
+Convert Skyrim Legendary Edition animations to work with Special Edition
 
 
 ### 6.4 BSA Extractor
-A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. Note that MO2 has a built-in way to do that:
+A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. 
+
+https://www.nexusmods.com/skyrimspecialedition/mods/974
+
+
+Note that MO2 has a built-in way to do that:
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/assets/127792510/f0bbf459-1696-4992-a83f-bab69c15fdaa)
 
+enabling this will enable a prompt upon installing mods with BSAs to extract them.
+
 
 ### 6.5 BethINI
+Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
+
+https://www.nexusmods.com/skyrimspecialedition/mods/4875
+
+Here is a great guide to set it up:
+https://stepmodifications.org/wiki/SkyrimSE:2.2.0#BethINI_Setup
 
 
 ### 6.6 Bodyslide and Outfit Studio
@@ -154,23 +193,23 @@ https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home
 
 
 ### 6.8 DynDOLOD
+The best tool to enhance your long distance visuals.
 
-https://www.youtube.com/watch?v=encZYHEeQrQ
+Here is a great video guide by Gamerpoet on it: https://www.youtube.com/watch?v=encZYHEeQrQ
 
-Here is the official manual for it: https://dyndolod.info/
+Here is the official manual for DynDOLOD: https://dyndolod.info/
 
 
 ### 6.7 Synthesis
 One of the greatest tools, it can patch your entire modlist. 
 
+A basic guide on using Synthesis is available [here](https://github.com/Mutagen-Modding/Synthesis)
+Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
 
 
 ***
 
 ## 7. RESPECT MOD AUTHORS (AND HELPFUL PEOPLE)
-One very annoying and quite appalling trend is the entitlement and rudeness of mod users towards mod authors. You are NOT entitled to any support, you are NOT entitled to a second of their time. If a mod does not work as you expect, be kind, be polite, and be helpful towards the mod author. Treat them with respect, as they often have put a lot of hours into creating mods, and shared them with you, most of the time free of charge. That comment also applies to paywalled mods, however! 
+One very annoying and quite appalling trend is the entitlement and rudeness of mod users towards mod authors. You are NOT entitled to any support, you are NOT entitled to a second of their time. If a mod does not work as you expect, be kind, be polite, and be helpful towards the mod author. Treat them with respect, as they often have put a lot of hours into creating mods, and shared them with you, most of the time free of charge. That comment also applies to paywalled mods! If you're unhappy, you have the option not to use said mod.
 
-
-***
-***
-
+When asking for help on the various places where help is offered, stay respectful and patient. Help is offered free of charge, out of the kindness of their hearts. People are taking time out of their schedules for you. Don't be rude or disrespectful. Be grateful. 

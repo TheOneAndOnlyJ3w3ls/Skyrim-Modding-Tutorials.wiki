@@ -19,8 +19,12 @@ Instead, use the process of ESLifying (flagging ESP files as ESL), so that they 
 
 Do note that not all plugins should be flagged ESL.
 
-Have a read here:
-https://www.nexusmods.com/skyrimspecialedition/articles/4514
+Have a read here: https://www.nexusmods.com/skyrimspecialedition/articles/4514
+
+Here is an explanation for which plugins can be ESLified: https://www.youtube.com/watch?v=g_urrHrGQOY
+
+### Ruddy88's ESLify
+This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 
 
 Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/watch?v=0jJ_sxCMw9E
 

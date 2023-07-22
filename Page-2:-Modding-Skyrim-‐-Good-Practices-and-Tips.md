@@ -27,7 +27,7 @@ Read this guide on nexus on the matter:
 https://www.nexusmods.com/skyrimspecialedition/mods/21618
 
 
-### Ruddy88's ESLify
+### 2.1 Ruddy88's ESLify
 This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 
 
 Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/watch?v=0jJ_sxCMw9E
@@ -35,8 +35,9 @@ Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/wa
 Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
-### ESLify Everything 
+### 2.2 ESLify Everything 
 https://www.nexusmods.com/skyrimspecialedition/mods/75248
+
 
 ## 3. ABOUS FNIS AND NEMESIS
 Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
@@ -81,3 +82,5 @@ A grass cache can then be **_used_** by DynDOLOD to create grass LOD. This will 
 
 ### Precaching Grass on Anniversary Edition
 Sadly, the grass precache requires you to use a 1.5.97 version of the game. However, you can temporarily downgrade for grass caching, and then use the generated grass cache on AE! 
+
+

@@ -78,7 +78,8 @@ https://www.nexusmods.com/skyrimspecialedition/mods/42161
 https://www.nexusmods.com/skyrimspecialedition/mods/66743
 * Conflict Deleter: Remove all overridden files from your modlist, to gain space
 https://github.com/LostDragonist/MO2-Plugins
-
+* Set CPU Affinity: Automatically calculates and sets the CPU affinity for Skyrim Priority SE AE
+https://www.nexusmods.com/skyrimspecialedition/mods/94636?
 
 ***
 
@@ -158,7 +159,9 @@ https://www.youtube.com/watch?v=encZYHEeQrQ
 
 Here is the official manual for it: https://dyndolod.info/
 
-### 6.7 ...
+
+### 6.7 Synthesis
+One of the greatest tools, it can patch your entire modlist. 
 
 
 

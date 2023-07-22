@@ -1,4 +1,4 @@
-# COMMANDMENTS
+# COMMANDMENTS OF SKYRIM MODDING
 ## 1. DON'T ADD/REMOVE/UPDATE MODS MID-PLAYTHROUGH
 ### 1.1 Best Practice
 Never do any change to your modlist, that is the safest way. 

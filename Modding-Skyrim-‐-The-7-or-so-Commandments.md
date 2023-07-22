@@ -67,7 +67,7 @@ You
 MO2 has an export function for your modlist.
 You can then use this in modwatchto share that when needed: https://modwat.ch/ 
 
-### 3.5 Has aNumber of Helpful Plugins
+### 3.5 Has a Number of Helpful Plugins
 MO2 has some very neat plugins to help on your modding journey.
 * Grass precache: see 
 * Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
@@ -77,19 +77,21 @@ MO2 has some very neat plugins to help on your modding journey.
 ***
 
 ## 4. STAY ORGANISED
-### 4.1 USE SEPARATORS
+### 4.1 Use Separators
 
 Check this mod: Better Separators For Mod Organizer 2 (MO2) https://www.nexusmods.com/skyrimspecialedition/mods/79426
 
 
-### 4.2 AVOID MERGING DOWNLOADS
+### 4.2 Avoid merging when installing
 When you install mods that have several files, it is advisable to install each as a separate mod, for easier tracking. 
 Of course, feel free to select Merge on the popup if you are fine with grouping them all into one mod... Be careful of updates though!
 
 
-### 4.3 CREATE OUTPUTS FOR YOUR TOOLS
+### 4.3 Create Output Mods for your Tools
 Nemesis should be setup in a certain way in MO2, see this https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2
-Apply the same logic as above for all of your tools, the goal is to declutter your overwrite folder. 
+
+Apply the same logic as above for all of your tools, the goal is to declutter your overwrite folder.
+Ideally each tool that outputs files should get its own Output mod. That applies to SSEEdit, Wrye Bash, Bodyslide, Mator Smash...
 
 
 ### 4.4 KEEP YOUR OVERWRITE CLEAN
@@ -124,10 +126,16 @@ A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that b
 ### 6.5 BethINI
 
 
-### 6.6 DynDOLOD
+### 6.6 Bodyslide and Outfit Studio
 
 
-### 6.7 
+### 6.7 EasyNPC
+
+
+### 6.8 DynDOLOD
+
+
+### 6.7 ...
 
 
 

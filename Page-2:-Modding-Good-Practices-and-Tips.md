@@ -22,6 +22,9 @@ Do note that not all plugins should be flagged ESL.
 Have a read here:
 https://www.nexusmods.com/skyrimspecialedition/articles/4514
 
+Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/watch?v=0jJ_sxCMw9E
+
+Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
 ## 3. ABOUS FNIS AND NEMESIS

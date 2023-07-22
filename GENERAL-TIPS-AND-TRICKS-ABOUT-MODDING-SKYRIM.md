@@ -1,20 +1,23 @@
 # COMMANDMENTS
 ## 1. DON'T ADD/REMOVE/UPDATE MODS MID-PLAYTHROUGH
-### 1.1 BEST PRACTICE
-Never do any change to your modlist, that is the safest way. Avoid changing any mod with scripts like the plague mid playthrough!
+### 1.1 Best Practice
+Never do any change to your modlist, that is the safest way. 
 
 You can, and should create new saves everytime you make a change. If you just want to test something, you can also type `coc riverwood` in the console from the main menu, before loading a save or creating a new one, it will place you directly on the map with a default character.
 
-### 1.2 MODS THAT CAN BE CHANGED MID-PLAYTHROUGH
-However, there are some types of mods that are **_generally_** safe to add/remove/update mid-playthrough
+
+### 1.2 Mods unsafe to change mid-playthrough
+Mid-playthrough, avoid:
+* any mod with scripts like the plague, unless explicitely confirmed by the mod author to be safe. Even so, be cautious.
+* Updating any mod than changed from ESP to ESL or ESP-flagged-ESL (ESPFE): If you had a mod that was ESP loaded in your save, you cannot make it ESL/ESPFE and load that save. Make sure to ESLify mods before you add them.
+
+
+### 1.3 Mods safer to change mid-playthrough
+There are some types of mods that are **_generally_** safe to add/remove/update mid-playthrough
 * MESHES & TEXTURES
 * ANIMATION (if not scripted): DAR-OAR based mods for example are safe to add and remove at any time
 * Most SKSE DLL mods (**read mod pages to confirm**! The mod author should explicitely say when their mod cannot be installed mid playthrough)
 * Weapons & Armour mods (when they don't have a scripted distribution)
-
-
-### 1.3 MODS THAT CANNOT BE CHANGED MID-PLAYTHROUGH
-Avoid mods with scripts, unless explicitely confirmed by the mod author to be safe. Even so, be cautious.
 
 
 ### 1.4 FALLRIM TOOLS IS NOT MAGIC, IT IS A LAST RESORT
@@ -55,6 +58,11 @@ You
 ### 3.4 EXPORTING YOUR MODLIST AND LOAD ORDER
 MO2 has an export function for your modlist.
 You can then use this in modwatchto share that when needed: https://modwat.ch/ 
+
+### 3.5 SUPPORTS PLUGINS
+MO2 has some very neat plugins to help on your modding journey.
+Root Builder (optional)
+
 
 ***
 
@@ -97,10 +105,14 @@ This is one of the most useful tool you will need.
 ### 6.3 Cathedral Asset optimizer (CAO)
 
 
-### DynDOLOD
+### 6.4 BSA Extractor
 
 
-### Root Builder (optional)
+### 6.5 DynDOLOD
+
+
+### 6.7 
+
 
 
 ***

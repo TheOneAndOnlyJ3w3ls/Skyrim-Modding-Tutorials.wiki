@@ -20,7 +20,7 @@ Here is the direct link to the correct version: [DIRECT LINK](https://www.nexusm
 
 **Option 3**: Get a copy of a downgraded Skyrim version 1.5.97
 
-* Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it, I chose to install a new game folder somewhere else in version 1.5.97
+* Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it, choose to install into a new game folder somewhere else (in version 1.5.97)
 * Download SKSE for game version 1.5.97 (version 2.0.20) [HERE](https://skse.silverlock.org/) and place it in the new folder
 * In MO2, go to Settings > Paths > Managed game and choose the exe of the newly created game folder. MO2 will restart.
 

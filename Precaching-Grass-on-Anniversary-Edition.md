@@ -45,8 +45,10 @@ You may want these mods too (optional):
 
 ### Step 3: Copy/clone your MO2 AE profile to another one, name it Grass Caching
 * In MO2 it's as easy as Profile, <Mange...>, Copy
+
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/assets/127792510/797deffe-e3a4-4838-9add-05f3a48df0a5)
 
+***
 
 ### Step 4: Enable only mods you need for grass caching
 * Enable the mods you setup on Step 1.
@@ -60,7 +62,6 @@ Note: grass mods must match your AE modlist or you'll not see the correct grasse
 
 ### Step 5: Get Worldspaces information for grass (check NGIO mod for instructions)
 * Install Worldspaces with Grass SSEEdit Script for No Grass In Objects
-
 https://www.nexusmods.com/skyrimspecialedition/mods/55152
 
 * Follow the instructions on the mod page:
@@ -82,8 +83,18 @@ https://www.nexusmods.com/skyrimspecialedition/mods/55152
 ### Step 7: Switch back to your Skyrim AE 1.6+
 
 If you chose option 1: 
-* Switch back to your Skyrim AE in MO2 (Settings > Paths > Managed Game and select the AE executable). MO2 will restart.
 * Switch back to your AE MO2 profile
 * Enable the mod you created with the Precache Grass files
 * Run LOOT
-* Do your TexGen and DynDOLOD generation, with Grass LOD options
+
+If you chose option 2: 
+* Verify game files in Steam
+* Switch back to your AE MO2 profile
+* Enable the mod you created with the Precache Grass files
+* Run LOOT
+
+If you chose option 3: 
+* Switch back to your Skyrim AE exe in MO2 (Settings > Paths > Managed Game and select the AE executable). MO2 will restart.
+* Switch back to your AE MO2 profile
+* Enable the mod you created with the Precache Grass files
+* Run LOOT

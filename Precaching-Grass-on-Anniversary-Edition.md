@@ -4,16 +4,19 @@ It is possible to use a grass cache on Anniversaryy Edition 1.6+ (AE). However, 
 ### Step 1: Go back to Skyrim SE (1.5.97)
 That is sadly unavoidable, but it is just temporary.
 
-**Option 1**: 
+
+**Option 1**: Skyrim Lite Loader
 Use this mod to switch between AE and SE easily. Follow instructions on the mod page (especially about SKSE)
 https://www.nexusmods.com/skyrimspecialedition/mods/58271
 
-**Option 2**: 
+
+**Option 2**: Best of Both Downgrade
 * Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it. Downgrade to 1.5.97 **with best of both worlds**.
 Here is the direct link to the correct version: [DIRECT LINK](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=318087&nmm=0&game_id=1704)
 * Download SKSE for game version 1.5.97 (version 2.0.20) [HERE](https://skse.silverlock.org/) and place it in the new folder
 
-**Option 3**: Get a copy of a downgraded Skyrim version 1.5.97 (I personally keep a separate, clean, untouched game folder in version 1.5.97 just for that) 
+
+**Option 3**: Get a copy of a downgraded Skyrim version 1.5.97
 * Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it, I chose to install a new game folder somewhere else in version 1.5.97
 * Download SKSE for game version 1.5.97 (version 2.0.20) [HERE](https://skse.silverlock.org/) and place it in the new folder
 * In MO2, go to Settings > Paths > Managed game and choose the exe of the newly created game folder. MO2 will restart.

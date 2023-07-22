@@ -34,3 +34,11 @@ It will also give you the RefID.
 2. Lookup the files in the Data tab in MO2. 
 
 3. Look for conflicts in xEdit using the RefID found ingame. Type it in the FormID field on the top left of te window.
+
+
+## MCM not showing up
+Things to try: 
+1. try on a new game.
+2. try the console command
+`setstage SKI_ConfigManagerInstance 1`
+3. Reinstall MCM Helper

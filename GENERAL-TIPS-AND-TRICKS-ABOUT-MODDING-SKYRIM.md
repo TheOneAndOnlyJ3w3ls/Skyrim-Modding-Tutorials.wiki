@@ -39,29 +39,39 @@ Most issues can be avoided by simply doing that.
 
 
 ## 3. USE MOD ORGANISER 2
-Anyone who knows how to mod will recommend Mod Organiser 2 over Vortex for Skyrim. If you are still on NMM (Nexus Mod Manager), swap as soon as possible.
+Anyone who knows how to mod will recommend Mod Organiser 2 (MO2) over Vortex for Skyrim. If you are still on NMM (Nexus Mod Manager), swap as soon as possible.
 MO2 can also be fully integrated with the nexus, allowing you to download mods directly in its download folder, and installing.
+
+Good news, moving from Vortex to MO2 can be simplified greatly using this new tool!
+https://www.nexusmods.com/skyrimspecialedition/mods/87160
+
 
 There are several reasons why MO2 is better:
 
-### 3.1 CONFLICT RESOLUTION
+
+### 3.0 Does Not Touch Your Skyrim Folders
+MO2 does not place files directly in your Skyrim Data folder. As such, you will NEVER have to reinstall Skyrim because of a mod messing up in there.
+
+### 3.1 Easier Conflict Resolution
 It allows for a more granular control over conflicts. It provides a clear interface for conflicts management, much clearer than Vortex's quite frankly very confusing visual map... 
 It also allows hiding/deleting specific conflicting files in mods, which Vortex does not allow.
 
-### 3.2 MODS HAVE A PRIORITY
+### 3.2 Mods Have a Priority
 MO2 allows you to sort by priority, which allows a clearer understanding of which mod would potentially win conflicts, giving a clearer view on your entire list.
 
-### 3.3 MORE FILTERING OPTIONS
+### 3.3 More Filtering Options
 MO2 provides a lot of easily accessible options to filter your mod list, including filtering out by mods containing SKSE plugins, etc
 You 
 
-### 3.4 EXPORTING YOUR MODLIST AND LOAD ORDER
+### 3.4 Easy Exporting of Your Modlist and Load Order
 MO2 has an export function for your modlist.
 You can then use this in modwatchto share that when needed: https://modwat.ch/ 
 
-### 3.5 SUPPORTS PLUGINS
+### 3.5 Has aNumber of Helpful Plugins
 MO2 has some very neat plugins to help on your modding journey.
-Root Builder (optional)
+* Grass precache: see 
+* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
+* Crash Log Viewer (only for Crash Logger, not .Net Script Framework)
 
 
 ***
@@ -106,9 +116,15 @@ This is one of the most useful tool you will need.
 
 
 ### 6.4 BSA Extractor
+A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. Note that MO2 has a built-in way to do that:
+
+![image](https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/assets/127792510/f0bbf459-1696-4992-a83f-bab69c15fdaa)
 
 
-### 6.5 DynDOLOD
+### 6.5 BethINI
+
+
+### 6.6 DynDOLOD
 
 
 ### 6.7 
@@ -146,11 +162,18 @@ Instead, use the process of ESLifying (flagging ESP files as ESL), so that they 
 
 Do note that not all plugins should be flagged ESL.
 
+Have a read here:
+https://www.nexusmods.com/skyrimspecialedition/articles/4514
+
+
 
 ## ABOUS FNIS AND NEMESIS
 Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
 
 Remove all traces of FNIS and of its output, and move on to Nemesis.
+
+Here is how Nemesis should be installed: https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2
+
 
 
 ## ABOUT HDT-SMP
@@ -166,10 +189,11 @@ Just upgrade to Open Animation Replacer (OAR).
 
 It is better than Dynamic Animation Replacer (DAR) in every way:
 * it is retro-compatible with all DAR mods
-* it has a user interface that allows you to view and edit animation conditions ingame, and view which animations play at any given time with an animation log.
+* it has a user interface that allows you to view and edit animation conditions **ingame**, and view which animations play at any given time with an animation log.
+* it is open source, and built on Commonlib NG, meaning it will live on longer thanks to the support of the community
 
 
-### ABOUT GRASS PRECACHE AND GRASS LOD
+## ABOUT GRASS PRECACHE AND GRASS LOD
 There is a lot of confusion between the two. They are not one and the same. 
 
 A grass precache (or grass cache) is something that must be generated using the tool on No Grass In Objects mod page. A Grass cache allows the game to read the grass on a file stored on the disk, rather than generating it on the fly as in vanilla Skyrim. As such, on its own, it allows gaining in stability (less stutter) when you change cells ingame, as reading the grass precache is faster than generating it on the fly.

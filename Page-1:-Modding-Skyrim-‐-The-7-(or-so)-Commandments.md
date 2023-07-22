@@ -52,6 +52,8 @@ There are several reasons why MO2 is better:
 ### 3.0 Does Not Touch Your Skyrim Folders
 MO2 does not place files directly in your Skyrim Data folder. As such, you will NEVER have to reinstall Skyrim because of a mod messing up in there.
 
+https://www.youtube.com/watch?v=Ksp_yPq637s
+
 ### 3.1 Easier Conflict Resolution
 It allows for a more granular control over conflicts. It provides a clear interface for conflicts management, much clearer than Vortex's quite frankly very confusing visual map... 
 It also allows hiding/deleting specific conflicting files in mods, which Vortex does not allow.

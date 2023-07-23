@@ -137,9 +137,10 @@ I would recommend using it mainly, even exclusively, for the leveled lists.
 
 
 ### 6.3 Cathedral Asset optimizer (CAO)
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/23316)
+
 An automation tool used to optimize BSAs, meshes, textures and animations. It is a very helpful tool, here is an extract of the mod page on its features:
 
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/23316)
 
 General :
 All optimization options can be performed on just a single mod or multiple mods at once
@@ -165,10 +166,9 @@ Convert Skyrim Legendary Edition animations to work with Special Edition
 
 
 ### 6.4 BSA Extractor
-A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. 
-
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/974)
 
+A Bethesda Softworks Archive (BSA) file is a compressed file (like a ZIP) that bbethesda games use to store assets. This tool can allow you to unpack those files. 
 
 Note that MO2 has a built-in way to do that:
 
@@ -178,37 +178,42 @@ enabling this will enable a prompt upon installing mods with BSAs to extract the
 
 
 ### 6.5 BethINI
-Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
-
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4875)
+
+Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
 
 Here is a great guide to set it up:
 https://stepmodifications.org/wiki/SkyrimSE:2.2.0#BethINI_Setup
 
 
 ### 6.6 Bodyslide and Outfit Studio
-An easy to use tool for customizing bodies and outfits, creating new bodies and outfits, and converting outfits between body types.
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201)
 
+An easy to use tool for customizing bodies and outfits, creating new bodies and outfits, and converting outfits between body types.
 This tool is mainly used to conform armours to your character's body shape.
 
 Here is the official wiki for it: [Official WIKI](https://github.com/ousnius/BodySlide-and-Outfit-Studio/wiki/Guides-and-Documentation)
 
 
 ### 6.7 EasyNPC
-Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls.
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/52313)
+
+Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls. The best tool there is to fix/prevent the infamous blackface issues.
 
 Here is its wiki detailing how to use it:
 [Official WIKI](https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home)
 
 
 ### 6.8 DynDOLOD
-The best tool to enhance your long distance visuals.
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/68518)
+
+The best tool to enhance your long distance visuals. Note: it has an impact on your FPS.
 
 Here is the official manual for DynDOLOD: https://dyndolod.info/
 
 Here is a great video guide: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=encZYHEeQrQ)
+
+Here is a link to the S.T.E.P. Guide which details different optimized parameters for DynDOLOD. [STEP Guide](https://stepmodifications.org/wiki/SkyrimSE:2.2.0#STEP_5)
 
 
 ### 6.7 Synthesis

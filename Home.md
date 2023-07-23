@@ -1,4 +1,4 @@
-Welcome to the Nemesis-tutorial wiki!
+Welcome to J3w3ls' Skyim Modding Tutorial wiki!
 
 Feel free to read through the following pages on this wiki.
 

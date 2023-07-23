@@ -206,9 +206,9 @@ Here is its wiki detailing how to use it:
 ### 6.8 DynDOLOD
 The best tool to enhance your long distance visuals.
 
-Here is a great video guide: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=encZYHEeQrQ)
-
 Here is the official manual for DynDOLOD: https://dyndolod.info/
+
+Here is a great video guide: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=encZYHEeQrQ)
 
 
 ### 6.7 Synthesis
@@ -217,6 +217,17 @@ One of the greatest tools, it can patch your entire modlist.
 A basic guide on using Synthesis is available [here](https://github.com/Mutagen-Modding/Synthesis)
 
 Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
+
+
+### 6.7 Nemesis
+This is the main tool you'll use for animation and behaviour patching.
+
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
+
+Here are instructions on how to install it:
+[Tutorial: How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/wiki/Tutorial:-How-to-setup-Nemesis-properly-in-MO2)
+
+
 
 
 ***

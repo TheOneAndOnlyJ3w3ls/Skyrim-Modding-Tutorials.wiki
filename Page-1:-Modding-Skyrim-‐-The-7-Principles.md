@@ -105,7 +105,7 @@ Apply the same logic as above for all of your tools, the goal is to declutter yo
 Ideally each tool that outputs files should get its own Output mod. That applies to SSEEdit, Wrye Bash, Bodyslide, Mator Smash...
 
 
-### 4.4 KEEP YOUR OVERWRITE CLEAN
+### 4.4 Keep Your Overwrite Clean
 This goes in tandem with the previous point. Your overwrite folder should be empty or near empty. You can create an output mod for all mod settings or MCM config files that are generated at runtime (those will appear in overwrite too).
 
 ***

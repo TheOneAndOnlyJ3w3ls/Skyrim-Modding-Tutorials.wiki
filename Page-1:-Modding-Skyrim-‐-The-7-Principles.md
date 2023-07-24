@@ -40,7 +40,10 @@ Most issues can be avoided by simply doing that.
 
 ## 3. USE MOD ORGANISER 2
 Anyone who knows how to mod will recommend Mod Organiser 2 (MO2) over Vortex for Skyrim. If you are still on NMM (Nexus Mod Manager), swap as soon as possible.
-MO2 can also be fully integrated with the nexus, allowing you to download mods directly in its download folder, and installing.
+
+While Vortex has collections going for it, its flaws become more and more apparent the more mods you add. It's fine if you have 100 mods or less, but the more you add, the more you'll regret not swapping to MO2.
+
+MO2 can also be fully integrated with the nexus, allowing you to download mods directly in its download folder, and then installing.
 
 Good news, moving from Vortex to MO2 can be simplified greatly using this new tool!
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/87160)

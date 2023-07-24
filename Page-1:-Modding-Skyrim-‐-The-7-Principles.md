@@ -46,7 +46,7 @@ While Vortex has collections going for it, its flaws become more and more appare
 MO2 can also be fully integrated with the nexus, allowing you to download mods directly in its download folder, and then installing.
 
 Good news, moving from Vortex to MO2 can be simplified greatly using this new tool!
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/87160)
+[Nexus mod page](https://www.nexusmods.com/site/mods/545)
 
 
 There are several reasons why MO2 is better:

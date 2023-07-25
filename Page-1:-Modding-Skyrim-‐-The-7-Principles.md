@@ -89,8 +89,7 @@ MO2 has some very neat plugins to help on your modding journey.
 
 ## 4. STAY ORGANISED
 ### 4.1 Use Separators
-
-Check this mod: Better Separators For Mod Organizer 2 (MO2) https://www.nexusmods.com/skyrimspecialedition/mods/79426
+Check this mod: Completely Organized Separators for MO2 - Order and Structure (COSMOS) https://www.nexusmods.com/skyrimspecialedition/mods/96582
 
 
 ### 4.2 Avoid merging when installing

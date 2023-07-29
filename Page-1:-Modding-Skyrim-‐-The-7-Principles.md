@@ -84,6 +84,8 @@ MO2 has some very neat plugins to help on your modding journey.
 [Github page](https://github.com/LostDragonist/MO2-Plugins)
 * Set CPU Affinity: Automatically calculates and sets the CPU affinity for Skyrim Priority SE AE
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/94636)
+* Nexus Collections Downloader: allows downloading nexus collections inside MO2! 
+[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/96964)
 
 ***
 

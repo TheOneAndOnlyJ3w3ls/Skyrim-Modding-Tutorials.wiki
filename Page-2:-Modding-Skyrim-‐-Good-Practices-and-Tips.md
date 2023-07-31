@@ -12,7 +12,11 @@ If not, check the Requirements section on the nexus page in the "Mods that requi
 IF NONE EXIST: DON'T PERSTER THE AUTHOR FOR AN UPDATE, IT IS POINTLESS AND COUNTER PRODUCTIVE!
 
 
-## 2. Do not merge, ESLify
+## 2. Go slow, test often
+
+
+
+## 3. Do not merge, ESLify
 Avoid merging plugins. This is an old practice, and should only be used in extreme cases (massive amount of mods, in the several thousands) and only with mods you know won't ever update and don't have any dependency.
 
 Instead, use the process of ESLifying (flagging ESP files as ESL), so that they do not count towards the max of 254 ESP+ESM (you can have up to 4096 ESL plugins if I am not mistaken).
@@ -27,7 +31,7 @@ Read this guide on nexus on the matter:
 https://www.nexusmods.com/skyrimspecialedition/mods/21618
 
 
-### 2.1 Ruddy88's ESLify
+### 3.1 Ruddy88's ESLify
 This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 
 
 Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/watch?v=0jJ_sxCMw9E
@@ -35,11 +39,11 @@ Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/wa
 Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
-### 2.2 ESLify Everything 
+### 3.2 ESLify Everything 
 https://www.nexusmods.com/skyrimspecialedition/mods/75248
 
 
-## 3. ABOUS FNIS AND NEMESIS
+## 4. ABOUS FNIS AND NEMESIS
 Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
 
 Remove all traces of FNIS and of its output, and move on to Nemesis.
@@ -47,7 +51,7 @@ Remove all traces of FNIS and of its output, and move on to Nemesis.
 Here is how Nemesis should be installed: https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2
 
 
-## 4. ABOUT HDT-SMP
+## 5. ABOUT HDT-SMP
 Use Faster HDT-SMP (FSMP), not the original "HDT-SMP" mod. It is outdated, and fully replaced by FSMP. Older mods may list the old one as a requirement but don't worry, FSMP fully replaces it.
 
 However, a word of warning: using HDT-SMP will have an impact on your FPS, especially the more mods you install with SMP clothing or hair, and how many NPCs wear them around you.
@@ -55,7 +59,7 @@ However, a word of warning: using HDT-SMP will have an impact on your FPS, espec
 FSMP's download page is a little cluttered, but I would recommend getting version 1.50.9-rc1 or above (at the time of writing). This version has a significant improvement built-in, in that it will offload the calculations on another core than the main one Skyrim uses. This should help with performance in dense areas with high drawcalls on top.
 
 
-## 5. ABOUT DAR AND OAR
+## 6. ABOUT DAR AND OAR
 Just upgrade to Open Animation Replacer (OAR). 
 
 It is better than Dynamic Animation Replacer (DAR) in every way:
@@ -64,7 +68,7 @@ It is better than Dynamic Animation Replacer (DAR) in every way:
 * it is open source, and built on Commonlib NG, meaning it will live on longer thanks to the support of the community
 
 
-## 6. ABOUT GRASS PRECACHE AND GRASS LOD
+## 7. ABOUT GRASS PRECACHE AND GRASS LOD
 There is a lot of confusion between the two. They are not one and the same. 
 
 ### Grass Precache
@@ -82,5 +86,5 @@ A grass cache can then be **_used_** by DynDOLOD to create grass LOD. This will 
 
 ### Precaching Grass on Anniversary Edition
 Sadly, the grass precache requires you to use a 1.5.97 version of the game. However, you can temporarily downgrade for grass caching, and then use the generated grass cache on AE! 
-
+Check the tutorial on the right hand side for that!
 

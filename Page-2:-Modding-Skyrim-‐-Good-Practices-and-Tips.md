@@ -13,7 +13,7 @@ IF NONE EXIST: DON'T PERSTER THE AUTHOR FOR AN UPDATE, IT IS POINTLESS AND COUNT
 
 
 ## 2. Go slow, test often
-One of the worst thing you can do is to just rush install a bunch of mods without thought or care. Even if you are organised, you may end up losing more time than if you had taken a more slow and careful approach. Don't go installing 20-30 mods at a time. Install 5 mods max, and test ingame.
+One of the worst thing you can do is to just rush install a bunch of mods without thought or care. Even if you are organised, you may end up losing more time than if you had taken a more slow and careful approach. Don't go installing 20-30 mods at a time. Install 5 mods max, and test ingame. You don't want to have to go back through 30 mods to find the one causing instablity or crashes...
 
 **A litte trick to text quicker**: 
 From the main menu, before clicking on Load or New save, open the console and type `coc riverwood`. It will place you directly on the map with a default Dragonborn. That way you skip every tedious step of the vanilla start or character creation, and you can just go about testing whatever it is you have to test.

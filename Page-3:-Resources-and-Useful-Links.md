@@ -9,3 +9,4 @@ Another excellent, very detailed and correct guide that doubles as a modlist. It
 
 [Crash-Bonanza](https://github.com/Fikthenig/Crash-Bonanza) :
 This is a central place where people can post some of the common crashes that the community faces and the possible fixes and advice to workaround and prevent these issues.
+Here is a text version of this: https://pastebin.com/rTvcM4Cq

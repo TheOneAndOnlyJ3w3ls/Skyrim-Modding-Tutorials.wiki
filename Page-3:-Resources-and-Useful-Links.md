@@ -7,6 +7,10 @@ One of the best guides out there, period.
 Another excellent, very detailed and correct guide that doubles as a modlist. It is packed full of useful advice
 
 
+[The Animonculory modding resources](https://github.com/The-Animonculory/Modding-Resources) :
+Useful resources from known mod authors 
+
+
 [Crash-Bonanza](https://github.com/Fikthenig/Crash-Bonanza) :
 This is a central place where people can post some of the common crashes that the community faces and the possible fixes and advice to workaround and prevent these issues.
 Here is a text version of this: https://pastebin.com/rTvcM4Cq

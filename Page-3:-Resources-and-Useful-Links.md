@@ -8,7 +8,7 @@ Another excellent, very detailed and correct guide that doubles as a modlist. It
 
 
 [The Animonculory modding resources](https://github.com/The-Animonculory/Modding-Resources) :
-Useful resources from known mod authors 
+Useful resources from known wabbajack list authors 
 
 
 [Crash-Bonanza](https://github.com/Fikthenig/Crash-Bonanza) :

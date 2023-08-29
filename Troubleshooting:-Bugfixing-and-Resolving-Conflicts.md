@@ -23,9 +23,11 @@ Overall, if you are well organised, you should have no trouble finding out the c
 3. Load all your mods into xEdit.
 4. Lookup the formid of the cell (top left), and open the cell using the +
 5. Click on the landscape record inside the cell
-6. Check on the right hand side which mods modify it last. Try to figure out which mod should win the conflict.
-7. Load the mod below others (or create a patch if need be), and test ingame
-8. Create a rule in LOOT.
+6. Check on the right hand side which mods modify it last. Try to figure out which mod should win the conflict. 
+7. (Only if a patch does not exist) create a patch by copying the Landscape record that should win the conflict into a new ESP flagged ESL plugin. 
+(Right click on the landscape record on the left hand pane > "Copy as overwrite into..." > Select ESP flagged ESL at the bottom, and name the plugin appropriately).
+8. Load the mod below others, and test ingame
+9. Create a rule in LOOT to load the patch after the conflicting one.
 
 
 ## PURPLE TEXTURES

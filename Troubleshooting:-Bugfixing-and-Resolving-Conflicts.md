@@ -16,13 +16,16 @@ Overall, if you are well organised, you should have no trouble finding out the c
 
 ## LANDSCAPE SEAMS - GENERIC PROCESS
 
-1. Find the cell in Modmapper https://modmapper.com/ (no need to load your modlist, just find the cell and click on it. It will give you the cell ID on the top left
-2. Load all your mods into xEdit.
-3. Lookup the formid of the cell (top left), and open the cell using the +
-4. Click on the landscape record inside the cell
-5. Check on the right hand side which mods modify it last. Try to figure out which mod should win the conflict.
-6. Load the mod below others (or create a patch if need be), and test ingame
-7. Create a rule in LOOT.
+1. Use the console to find the affected cell. Make use of the tfc command to get a birds eye view, and tg to toggle the grass. A cell will typically have a seam on all 4 sides. 
+2. Once identified, find the cell FormID. 2 options:
+- Use More Informative Console to find the cell. Deselect anything you may have selected and press Tab. It should show you the current cell information
+- Find the cell in Modmapper https://modmapper.com/ (no need to load your modlist, just find the cell and click on it. It will give you the cell ID on the top left.
+3. Load all your mods into xEdit.
+4. Lookup the formid of the cell (top left), and open the cell using the +
+5. Click on the landscape record inside the cell
+6. Check on the right hand side which mods modify it last. Try to figure out which mod should win the conflict.
+7. Load the mod below others (or create a patch if need be), and test ingame
+8. Create a rule in LOOT.
 
 
 ## PURPLE TEXTURES

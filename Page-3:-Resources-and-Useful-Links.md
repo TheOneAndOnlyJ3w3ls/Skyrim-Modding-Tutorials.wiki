@@ -14,3 +14,6 @@ Useful resources from known wabbajack list authors
 [Crash-Bonanza](https://github.com/Fikthenig/Crash-Bonanza) :
 This is a central place where people can post some of the common crashes that the community faces and the possible fixes and advice to workaround and prevent these issues.
 Here is a text version of this: https://pastebin.com/rTvcM4Cq
+
+[LivelyDismay / Learn-To-Mod](https://github.com/LivelyDismay/Learn-To-Mod/tree/main/lessons)
+Learn how to mod properly

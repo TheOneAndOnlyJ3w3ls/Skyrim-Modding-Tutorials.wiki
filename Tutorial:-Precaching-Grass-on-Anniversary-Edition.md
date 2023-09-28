@@ -88,9 +88,12 @@ https://www.nexusmods.com/skyrimspecialedition/mods/55152
 * Run LOOT
 * Log into Steam, Boot the game (SKSE via MO)
 * Make sure you can start a New Game and there aren't any issues, close the game.
-* Start the Precache Grass in MO2, save the cache files from Override as a mod.
+* Start the Precache Grass in MO2
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/assets/127792510/d9e15e3d-a2f9-49d2-b520-c178c6fcf30e)
+
+* Be patient, it takes a while. It will also crash a few times, that is normal.
+* When you get the message that the caching is done, save the grass cache files from your Overwrite as a mod. It is the grass folder, ignore MO2 saying it is invalid.
 
 ***
 
@@ -112,3 +115,12 @@ If you chose option 3:
 * Switch back to your AE MO2 profile
 * Enable the mod you created with the Precache Grass files
 * Run LOOT
+
+***
+
+### Step 8: Finalize the process
+You'll be making use of the following mod:
+Grass Cache Helper NG
+https://www.nexusmods.com/skyrimspecialedition/mods/101095?tab=description
+
+This mod will allow you to do all remaining steps that were previously manual. Make sure to read the mod page.

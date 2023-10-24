@@ -108,6 +108,8 @@ If you chose option 2:
 * Verify game files in Steam
 * Switch back to your AE MO2 profile
 * Enable the mod you created with the Precache Grass files
+* Disable the SE mods you installed in Step 2
+* Reinstall SKSE for AE
 * Run LOOT
 
 If you chose option 3: 

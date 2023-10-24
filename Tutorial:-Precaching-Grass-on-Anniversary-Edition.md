@@ -58,7 +58,7 @@ You may want these mods too (optional):
 ***
 
 ### Step 3: Copy/clone your MO2 AE profile to another one, name it Grass Caching
-* In MO2 it's as easy as Profile, <Mange...>, Copy
+* In MO2 it's as easy as Profile, <Manage...>, Copy
 
 ![image](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/assets/127792510/797deffe-e3a4-4838-9add-05f3a48df0a5)
 

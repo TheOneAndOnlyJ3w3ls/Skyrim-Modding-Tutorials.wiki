@@ -15,7 +15,7 @@ https://www.nexusmods.com/skyrimspecialedition/mods/58271
 
 * Use the Unofficial Skyrim Special Edition Downgrade Patcher and run it. Downgrade to 1.5.97 **with best of both worlds**.
 Here is the direct link to the correct version: [DIRECT LINK](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=318087&nmm=0&game_id=1704)
-* Download SKSE for game version 1.5.97 (version 2.0.20) [HERE](https://skse.silverlock.org/) and place it in the new folder
+* Download SKSE for game version 1.5.97 (version 2.0.20) [HERE](https://skse.silverlock.org/) and place it in the Skyrim main folder
 
 
 **Option 3**: Get a copy of a downgraded Skyrim version 1.5.97

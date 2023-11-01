@@ -46,7 +46,7 @@ Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
 ### 3.2 ESLify Everything 
-https://www.nexusmods.com/skyrimspecialedition/mods/75248
+DO NOT USE, the software is now flagged by pretty much all the antivirus software. 
 
 
 ## 4. ABOUS FNIS AND NEMESIS

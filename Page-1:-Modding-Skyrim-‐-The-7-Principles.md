@@ -87,6 +87,14 @@ MO2 has some very neat plugins to help on your modding journey.
 * Nexus Collections Downloader: allows downloading nexus collections inside MO2! 
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/96964)
 
+### 3.6 You can move your installation path easily
+It is actually possible to move where you have your mods (to another drive, even), with just a few simple steps.
+1. Make a backup of modlist and load order using the buttons above each respectively
+2. Open MO2 Settings > Paths, Open that base path folder in Windows Explorer. It should contain Downloads, Mods, Webcache, Profiles and Overwrite folders.
+3. Move those 5 folders above to another path of your choice, preferably close to the root of the drive (C:/Modding/MO2 for example)
+4. Change the base path in MO2 to the new base path, apply, close MO2
+5. Reopen MO2, if your mods and plugins are all disabled, don't panic, simply restore the backups you made in step 1 using the button above each respectively
+
 ***
 
 ## 4. STAY ORGANISED

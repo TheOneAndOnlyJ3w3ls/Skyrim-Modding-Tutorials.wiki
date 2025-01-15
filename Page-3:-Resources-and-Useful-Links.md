@@ -1,5 +1,5 @@
 # RESOURCES AND USEFUL LINKS
-[S.T.E.P. Guide](https://stepmodifications.org/wiki/SkyrimSE:2.2.0) :
+[S.T.E.P. Guide](https://stepmodifications.org/wiki/SkyrimSE:2.3) :
 One of the best guides out there, period. 
 
 

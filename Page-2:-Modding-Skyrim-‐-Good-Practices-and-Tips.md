@@ -88,9 +88,3 @@ Grass Precache Tips for faster generation:
 
 ### Grass LOD
 A grass cache can then be **_used_** by DynDOLOD to create grass LOD. This will allow you to have grass far away (infinite grass). Grass LOD have an impact on FPS, sometimes quite significant depending on the chosen grass density or the grass itself. 
-
-
-### Precaching Grass on Anniversary Edition
-Sadly, the grass precache requires you to use a 1.5.97 version of the game. However, you can temporarily downgrade for grass caching, and then use the generated grass cache on AE! 
-Check the tutorial on the right hand side for that!
-

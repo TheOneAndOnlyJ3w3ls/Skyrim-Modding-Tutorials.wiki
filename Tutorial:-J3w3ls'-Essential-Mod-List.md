@@ -54,7 +54,7 @@
 - [Save Unbaker](https://www.nexusmods.com/skyrimspecialedition/mods/85565)
 - [Auto Input Switch](https://www.nexusmods.com/skyrimspecialedition/mods/54309)
 - [Auto Audio Switch](https://www.nexusmods.com/skyrimspecialedition/mods/134404)
-- [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) _***Note: choose the minimal version during installation)***_
+- [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) _***Note: choose the minimal version during installation***_
 
 ## Nice to have bugfixes:
 - [Floating Ash Pile Fix](https://www.nexusmods.com/skyrimspecialedition/mods/63434)
@@ -70,7 +70,7 @@
 - [Camera Persistence Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/94490)
 - [NPC Infinite Block Fix - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/113227)
 - [Stamina of Steeds](https://www.nexusmods.com/skyrimspecialedition/mods/58742)
-- [Whirlwind Sprint Delayed Voice Fix - SSE](Whirlwind Sprint Delayed Voice Fix - SSEhttps://www.nexusmods.com/skyrimspecialedition/mods/92799)
+- [Whirlwind Sprint Delayed Voice Fix - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/92799)
 - [Buy and Sell Torches - Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/96387)
 - [World Encounter Noble Riding Horse Fix - WERoad02](https://www.nexusmods.com/skyrimspecialedition/mods/150951)
 - [Riften Temple Sconce Fix](https://www.nexusmods.com/skyrimspecialedition/mods/76169)

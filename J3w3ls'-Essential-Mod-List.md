@@ -43,12 +43,17 @@
 - [Beneath Bronze Waters Start Fix](https://www.nexusmods.com/skyrimspecialedition/mods/87760)
 - [Delphine Skyhaven Bugfix MQ203](https://www.nexusmods.com/skyrimspecialedition/mods/100595)
 
-## Mesh Fixes (Load early in your list):
+## Essential Mesh Fixes:
+These mods should be loaded early in your list, so that other mods may overwrite them if needed
 - [Assorted Mesh Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/32117)
-- [Unofficial Materila Fix](https://www.nexusmods.com/skyrimspecialedition/mods/21027)
+- [Unofficial Material Fix](https://www.nexusmods.com/skyrimspecialedition/mods/21027)
 - [Blackreach Tentacle Mesh Fix](https://www.nexusmods.com/skyrimspecialedition/mods/43083)
 - [Labyrinthian Shalidor's Maze Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/52239)
 - [No More Blinding Fog﻿](https://www.nexusmods.com/skyrimspecialedition/mods/87342)
+
+
+
+# Additional Nice-to-Have Mods
 
 ## Nice to have:
 - [Save Unbaker](https://www.nexusmods.com/skyrimspecialedition/mods/85565)

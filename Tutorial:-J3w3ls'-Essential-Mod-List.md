@@ -13,8 +13,6 @@
 - [More Informative Console AE](https://www.nexusmods.com/skyrimspecialedition/mods/19250)
 - [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 - [Mfg Fix](https://www.nexusmods.com/skyrimspecialedition/mods/11669) + [Mfg Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/133568)
-- [Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)
-- [LOD Unloading Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/61251)
 - [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)
 - [CritterSpawn - Script Call Reduction](https://www.nexusmods.com/skyrimspecialedition/mods/141745)
 
@@ -32,6 +30,8 @@
 - [Dragonactorscript infinite loop fix](https://www.nexusmods.com/skyrimspecialedition/mods/87940)
 - [Bash Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/83581)
 - [Hunters Not Bandits﻿](https://www.nexusmods.com/skyrimspecialedition/mods/1547)
+- [Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)
+- [LOD Unloading Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/61251)
 
 ## Mesh fixes (Load early in your list):
 - [Assorted Mesh Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/32117)

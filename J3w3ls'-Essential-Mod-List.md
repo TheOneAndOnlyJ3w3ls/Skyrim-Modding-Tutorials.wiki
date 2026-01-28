@@ -32,7 +32,6 @@
 - [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)
 - [Barter Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/77173)
 - [Volkihar hostility fix](https://www.nexusmods.com/skyrimspecialedition/mods/95643)
-- [NPC AI Process Position Fix - NG](https://www.nexusmods.com/skyrimspecialedition/mods/69326)
 - [Alchemy XP Fix](https://www.nexusmods.com/skyrimspecialedition/mods/117389)
 
 ## Essential Quest Fixes

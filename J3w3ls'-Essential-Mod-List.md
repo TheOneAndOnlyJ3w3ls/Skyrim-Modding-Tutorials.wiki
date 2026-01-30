@@ -13,7 +13,8 @@
 - [More Informative Console AE](https://www.nexusmods.com/skyrimspecialedition/mods/19250)
 - [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 - [Mfg Fix](https://www.nexusmods.com/skyrimspecialedition/mods/11669) + [Mfg Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/133568)
-- [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)
+- [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999) (Note: have the mod overwrite USMP if needed)
+- [Script Optimization and Fixes Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/105144) (Note: have the mod overwrite UOSC when needed)
 - [CritterSpawn - Script Call Reduction](https://www.nexusmods.com/skyrimspecialedition/mods/141745)
 
 ## Essential bugfixes: 
@@ -25,20 +26,14 @@
 - [RemoveAllItems Freeze Fix](https://www.nexusmods.com/skyrimspecialedition/mods/90734)
 - [High Gate Ruins Puzzle Reset Fix﻿](https://www.nexusmods.com/skyrimspecialedition/mods/53643)
 - [Dwemer Gates Don't Reset - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/164849)
-- [Dragonactorscript infinite loop fix](https://www.nexusmods.com/skyrimspecialedition/mods/87940)
 - [NPC Stuck in Bleedout fix](https://www.nexusmods.com/skyrimspecialedition/mods/95489)
-- [World Encounter Hostility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/91403)
 - [Zero Bounty Hostility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/95989)
-- [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)
 - [Barter Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/77173)
 - [Volkihar hostility fix](https://www.nexusmods.com/skyrimspecialedition/mods/95643)
 - [Alchemy XP Fix](https://www.nexusmods.com/skyrimspecialedition/mods/117389)
 
 ## Essential Quest Fixes
 - [College of Winterhold Quest Start Fixes﻿](https://www.nexusmods.com/skyrimspecialedition/mods/53817)
-- [King Olaf's Fire Festival Not Ending Fix﻿](https://www.nexusmods.com/skyrimspecialedition/mods/65849)
-- [Magic Student (WIChangeLocation04) Quest Fix﻿](https://www.nexusmods.com/skyrimspecialedition/mods/80676)
-- [Neloth's Experimental Subject Quest (DLC2TTR4a) Fix﻿](https://www.nexusmods.com/skyrimspecialedition/mods/64016)
 - [Beneath Bronze Waters Start Fix](https://www.nexusmods.com/skyrimspecialedition/mods/87760)
 - [Delphine Skyhaven Bugfix MQ203](https://www.nexusmods.com/skyrimspecialedition/mods/100595)
 

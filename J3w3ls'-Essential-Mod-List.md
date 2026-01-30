@@ -34,6 +34,7 @@
 
 ## Essential Quest Fixes
 - [College of Winterhold Quest Start Fixes﻿](https://www.nexusmods.com/skyrimspecialedition/mods/53817)
+- [Neloth's Experimental Subject Quest (DLC2TTR4a) Fix](https://www.nexusmods.com/skyrimspecialedition/mods/64016)
 - [Beneath Bronze Waters Start Fix](https://www.nexusmods.com/skyrimspecialedition/mods/87760)
 - [Delphine Skyhaven Bugfix MQ203](https://www.nexusmods.com/skyrimspecialedition/mods/100595)
 

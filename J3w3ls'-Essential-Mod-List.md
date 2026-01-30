@@ -14,7 +14,7 @@
 - [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 - [Mfg Fix](https://www.nexusmods.com/skyrimspecialedition/mods/11669) + [Mfg Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/133568)
 - [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999) (Note: have the mod overwrite USMP if needed)
-- [Scripts Carefully Reworked Optimized and Tactfully Enhanced (SCROTE) - Simply Optimized Scripts AIO](https://www.nexusmods.com/skyrimspecialedition/mods/97155) (Note: have the mod overwrite UOSC when needed)
+- [Scripts Carefully Reworked Optimized and Tactfully Enhanced (SCROTE) - Simply Optimized Scripts AIO](https://www.nexusmods.com/skyrimspecialedition/mods/97155) (Note: load SimplyOptimizedScripts.esl from this mod after UOSC.esl)
 - [CritterSpawn - Script Call Reduction](https://www.nexusmods.com/skyrimspecialedition/mods/141745)
 
 ## Essential bugfixes: 

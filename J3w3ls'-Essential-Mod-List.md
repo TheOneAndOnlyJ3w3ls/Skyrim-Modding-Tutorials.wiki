@@ -83,3 +83,9 @@ These mods should be loaded early in your list, so that other mods may overwrite
 - [Slaughterfish Fast Travel And Submersion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/129228)
 - [Unaggressive Dragon Priests Fix](https://www.nexusmods.com/skyrimspecialedition/mods/69026)
 - [Stuck on Screen Load Door Prompt Fix](https://www.nexusmods.com/skyrimspecialedition/mods/96531)
+
+
+
+# Other recommendations
+
+- A "death alternative" mod such as [Soul Resurrection](https://www.nexusmods.com/skyrimspecialedition/mods/128265) is beneficial, due to the potential of save breaking bugs upon reloading a save without exiting the game. Avoid death alternative mods that teleport you somewhere else, due to the risk of breaking quests that lock you in a certain area.

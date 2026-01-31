@@ -21,7 +21,7 @@ There are some types of mods that are **_generally_** safe to add/remove/update 
 
 
 ### 1.4 FALLRIM TOOLS IS NOT MAGIC, IT IS A LAST RESORT
-Fallrim tools Resaver can recover a save, but it is a destructive process that can break saves permanently. 
+[Fallrim tools Resaver](https://www.nexusmods.com/skyrimspecialedition/mods/153641) can recover a save, but it is a destructive process that can break saves permanently. 
 It should only be used as a last resort to clean the save.
 
 You can however have a look in your saves with it, it could show potential script bloat building up, you may be able to take corrective actions before it gets too bad.

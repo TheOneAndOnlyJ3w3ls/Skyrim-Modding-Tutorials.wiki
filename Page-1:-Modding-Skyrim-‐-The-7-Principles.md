@@ -87,7 +87,6 @@ MO2 has some very neat plugins to help on your modding journey.
 * [FOMOD Plus](https://www.nexusmods.com/skyrimspecialedition/mods/141001): Show and install previous choices, filter your modlist by FOMOD-installed mods, scan to pre-populate FOMOD content detection
 * [Alaxouche's MO2 Plugins Repository](https://www.nexusmods.com/skyrimspecialedition/mods/150733): Log Analyser, Texture Analyser, CPU Core Optimizer,  MO2 Exclusion for Windows Defender
 * [NIF Preview](https://www.nexusmods.com/skyrimspecialedition/mods/137741): Preview meshes directly inside MO2!
-* []():
 
 
 ### 3.6 You can move your installation path easily
@@ -131,6 +130,9 @@ However, do note that LOOT will make a few mistakes, especially if your plugins 
 
 You will have to learn how to create custom rules, so that LOOT sorts some specific stuff properly (for example: Northern Road patches). Always double-check the load order after sorting with LOOT. If you see mods sorted incorrectly, you can force plugins to get sorted correctly
 
+**DO NOT USE LOOT ON EXISTING WABBAJACK MODLIST**, for risk of breaking the carefully designed and curated load order they come with.
+
+
 ***
 
 ## 6. LEARN THE TOOLS OF THE TRADE
@@ -148,7 +150,7 @@ Installation and setup: [Youtube tutorial by Gamerpoet](https://www.youtube.com/
 ### 6.2 Wrye Bash
 Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
 
-I would recommend using it mainly, even exclusively, for the leveled lists.
+I would recommend using it mainly, even exclusively, for the leveled lists, if at all. If using Synthesis (see below), this tool is obsolete due to the existence of the Leveled List Resolver patcher
 
 
 ### 6.3 Cathedral Asset optimizer (CAO)
@@ -192,8 +194,8 @@ Note that MO2 has a built-in way to do that:
 enabling this will enable a prompt upon installing mods with BSAs to extract them.
 
 
-### 6.5 BethINI
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4875)
+### 6.5 BethINI Pie
+[Nexus mod page](https://www.nexusmods.com/site/mods/631)
 
 Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
 
@@ -239,20 +241,22 @@ A basic guide on using Synthesis is available [here](https://github.com/Mutagen-
 Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
 
 
-### 6.7 Nemesis or Pandora
+### 6.7 Nemesis or Pandora Behaviour Engines
 This is the main tool you'll use for animation and behaviour patching. Choose one among them.
+
+Pandora is more powerful than Nemesis and can handle creature behaviour natively. It is still also in active development so any bug or issue can be addressed. As an added bonus, it is also much faster and more efficient than Nemesis
+[Pandora's mod page](https://www.nexusmods.com/skyrimspecialedition/mods/133232)
 
 [Nemesis mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
 Here are instructions on how to install it:
 [Tutorial: How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/wiki/Tutorial:-How-to-setup-Nemesis-properly-in-MO2)
 
-Pandora is more powerful than Nemesis and can handle creature behaviour natively. It is still also in active development so any bug or issue can be addressed
-
-
-
 
 ### 6.8 Other tools
-* [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946)
+* [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946): patches your entire list to make use of parallax/PBR/Complex material textures you have installed in your list
+* [ESLifier](https://www.nexusmods.com/skyrimspecialedition/mods/145168): Can ESLify mods and all of the files that have dependencies on them in a single go
+* [Octagon](https://www.nexusmods.com/skyrimspecialedition/mods/28773): An alternative to CAO, with more fine controls
+* [NifSkope](https://github.com/niftools/nifskope/releases): Open and edit .NIF files
 
 
 ***

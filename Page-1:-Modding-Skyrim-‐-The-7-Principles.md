@@ -147,10 +147,15 @@ Here is Gamerpoet's Tutorial: https://moddingmyway.com/xedit/
 
 Installation and setup: [Youtube tutorial by Gamerpoet](https://www.youtube.com/watch?v=wA5IlESvtCM)
 
-### 6.2 Wrye Bash
-Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
 
-I would recommend using it mainly, even exclusively, for the leveled lists, if at all. If using Synthesis (see below), this tool is obsolete due to the existence of the Leveled List Resolver patcher
+### 6.2 BethINI Pie
+[Nexus mod page](https://www.nexusmods.com/site/mods/631)
+
+Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
+
+Here is a great guide to set it up:
+https://stepmodifications.org/wiki/SkyrimSE:2.2.0#BethINI_Setup
+
 
 
 ### 6.3 Cathedral Asset optimizer (CAO)
@@ -194,16 +199,7 @@ Note that MO2 has a built-in way to do that:
 enabling this will enable a prompt upon installing mods with BSAs to extract them.
 
 
-### 6.5 BethINI Pie
-[Nexus mod page](https://www.nexusmods.com/site/mods/631)
-
-Bethini is used to open and read Skyrim ini files which are the configuration files of the game. It provides a user friendly interface to read and modify all the game parameters.
-
-Here is a great guide to set it up:
-https://stepmodifications.org/wiki/SkyrimSE:2.2.0#BethINI_Setup
-
-
-### 6.6 Bodyslide and Outfit Studio
+### 6.5 Bodyslide and Outfit Studio
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201)
 
 An easy to use tool for customizing bodies and outfits, creating new bodies and outfits, and converting outfits between body types.
@@ -212,7 +208,7 @@ This tool is mainly used to conform armours to your character's body shape.
 Here is the official wiki for it: [Official WIKI](https://github.com/ousnius/BodySlide-and-Outfit-Studio/wiki/Guides-and-Documentation)
 
 
-### 6.7 EasyNPC
+### 6.6 EasyNPC
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/52313)
 
 Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls. The best tool there is to fix/prevent the infamous blackface issues.
@@ -221,7 +217,7 @@ Here is its wiki detailing how to use it:
 [Official WIKI](https://github.com/focustense/easymod/wiki/EasyNPC-%E2%80%90-Home)
 
 
-### 6.8 DynDOLOD
+### 6.7 DynDOLOD
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/68518)
 
 The best tool to enhance your long distance visuals. Note: it has an impact on your FPS.
@@ -233,7 +229,7 @@ Here is a great video guide: [Youtube tutorial by Gamerpoet](https://www.youtube
 Here is a link to the S.T.E.P. Guide which details different optimized parameters for DynDOLOD. [STEP Guide](https://stepmodifications.org/wiki/SkyrimSE:2.2.0#STEP_5)
 
 
-### 6.7 Synthesis
+### 6.8 Synthesis
 One of the greatest tools, it can patch your entire modlist. 
 
 A basic guide on using Synthesis is available [here](https://github.com/Mutagen-Modding/Synthesis)
@@ -241,7 +237,7 @@ A basic guide on using Synthesis is available [here](https://github.com/Mutagen-
 Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
 
 
-### 6.7 Nemesis or Pandora Behaviour Engines
+### 6.9 Nemesis or Pandora Behaviour Engines
 This is the main tool you'll use for animation and behaviour patching. Choose one among them.
 
 Pandora is more powerful than Nemesis and can handle creature behaviour natively. It is still also in active development so any bug or issue can be addressed. As an added bonus, it is also much faster and more efficient than Nemesis
@@ -252,11 +248,19 @@ Here are instructions on how to install it:
 [Tutorial: How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/wiki/Tutorial:-How-to-setup-Nemesis-properly-in-MO2)
 
 
-### 6.8 Other tools
+### 6.10 Wrye Bash
+Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
+
+I would recommend using it mainly, even exclusively, for the leveled lists, if at all. If using Synthesis (see below), this tool is obsolete due to the existence of the Leveled List Resolver patcher
+
+
+### 6.11 Other noteworthy tools
 * [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946): patches your entire list to make use of parallax/PBR/Complex material textures you have installed in your list
 * [ESLifier](https://www.nexusmods.com/skyrimspecialedition/mods/145168): Can ESLify mods and all of the files that have dependencies on them in a single go
 * [Octagon](https://www.nexusmods.com/skyrimspecialedition/mods/28773): An alternative to CAO, with more fine controls
 * [NifSkope](https://github.com/niftools/nifskope/releases): Open and edit .NIF files
+* [Sniff](https://www.nexusmods.com/newvegas/mods/67829): A Fallout tool that works on Skyrim too, can perform some batch actions on meshes (change texture paths, renaming, optimizing/fixing flags)
+* [NIF Performance Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/169590): helps identify performance-heavy models that may impact your FPS, find missing textures, discover which NIFs use specific DDS files
 
 
 ***

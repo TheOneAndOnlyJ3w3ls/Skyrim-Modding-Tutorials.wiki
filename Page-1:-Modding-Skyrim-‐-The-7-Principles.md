@@ -74,18 +74,21 @@ You can then use this in modwatchto share that when needed: https://modwat.ch/
 
 ### 3.5 Has a Number of Helpful Plugins
 MO2 has some very neat plugins to help on your modding journey.
-* Grass precache: see No Grass in Objects mod page
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/42161)
-* Root Builder: manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/31720)
-* Crash Log Viewer (only for Crash Logger, not .Net Script Framework): easily access your crash logger logs
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/66743)
+* Grass precache: see [No Grass in Objects](https://www.nexusmods.com/skyrimspecialedition/mods/42161) mod page
+* [Root Builder](https://www.nexusmods.com/skyrimspecialedition/mods/31720): manage files in your skyrim root folder within MO2. That includes SKSE, ENB, Reshade, ... 
+* [Crash Log Viewer](https://www.nexusmods.com/skyrimspecialedition/mods/66743) (only for Crash Logger, not .Net Script Framework): easily access your crash logger logs
 * Conflict Deleter: Remove all overridden files from your modlist, to gain space
 [Github page](https://github.com/LostDragonist/MO2-Plugins)
 * Set CPU Affinity: Automatically calculates and sets the CPU affinity for Skyrim Priority SE AE
 [Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/94636)
-* Nexus Collections Downloader: allows downloading nexus collections inside MO2! 
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/96964)
+* [Download Manager Plus](https://www.nexusmods.com/skyrimspecialedition/mods/136003): Advanced download management, bulk mod installation, duplicate deletion, and more!
+* [Collections Manager for MO2](https://www.nexusmods.com/site/mods/1594): allows downloading nexus collections inside MO2! 
+* [Notes Panel for Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/147360): A simple notes panel in the right pane of MO2
+* [FOMOD Plus](https://www.nexusmods.com/skyrimspecialedition/mods/141001): Show and install previous choices, filter your modlist by FOMOD-installed mods, scan to pre-populate FOMOD content detection
+* [Alaxouche's MO2 Plugins Repository](https://www.nexusmods.com/skyrimspecialedition/mods/150733): Log Analyser, Texture Analyser, CPU Core Optimizer,  MO2 Exclusion for Windows Defender
+* [NIF Preview](https://www.nexusmods.com/skyrimspecialedition/mods/137741): Preview meshes directly inside MO2!
+* []():
+
 
 ### 3.6 You can move your installation path easily
 It is actually possible to move where you have your mods (to another drive, even), with just a few simple steps.
@@ -236,15 +239,20 @@ A basic guide on using Synthesis is available [here](https://github.com/Mutagen-
 Or join the [Synthesis/Mutagen discord](https://discord.gg/GdKZ3SH)
 
 
-### 6.7 Nemesis
-This is the main tool you'll use for animation and behaviour patching.
+### 6.7 Nemesis or Pandora
+This is the main tool you'll use for animation and behaviour patching. Choose one among them.
 
-[Nexus mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
-
+[Nemesis mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
 Here are instructions on how to install it:
 [Tutorial: How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/wiki/Tutorial:-How-to-setup-Nemesis-properly-in-MO2)
 
+Pandora is more powerful than Nemesis and can handle creature behaviour natively. It is still also in active development so any bug or issue can be addressed
 
+
+
+
+### 6.8 Other tools
+* [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946)
 
 
 ***

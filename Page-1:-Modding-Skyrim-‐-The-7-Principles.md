@@ -87,7 +87,7 @@ MO2 has some very neat plugins to help on your modding journey.
 * [FOMOD Plus](https://www.nexusmods.com/skyrimspecialedition/mods/141001): Show and install previous choices, filter your modlist by FOMOD-installed mods, scan to pre-populate FOMOD content detection
 * [Alaxouche's MO2 Plugins Repository](https://www.nexusmods.com/skyrimspecialedition/mods/150733): Log Analyser, Texture Analyser, CPU Core Optimizer,  MO2 Exclusion for Windows Defender
 * [NIF Preview](https://www.nexusmods.com/skyrimspecialedition/mods/137741): Preview meshes directly inside MO2!
-* [Hidden File Manager)(https://www.nexusmods.com/skyrimspecialedition/mods/157935): A plugin to manage hidden files. It detects, restores files to be hidden after mod updates or reinstallations and resolves hidden file conflicts so they will not show as conflicts
+* [Hidden File Manager](https://www.nexusmods.com/skyrimspecialedition/mods/157935): A plugin to manage hidden files. It detects, restores files to be hidden after mod updates or reinstallations and resolves hidden file conflicts so they will not show as conflicts
 
 ### 3.6 You can move your installation path easily
 It is actually possible to move where you have your mods (to another drive, even), with just a few simple steps.

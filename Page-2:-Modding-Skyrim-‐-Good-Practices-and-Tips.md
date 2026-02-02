@@ -52,7 +52,7 @@ WARNING, DO NOT USE!!! The software is now flagged by pretty much all the antivi
 
 ## 4. ABOUS FNIS, NEMESIS AND PANDORA
 This is the main tool you'll use for animation and behaviour patching.
-Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
+Let's make it simple: don't use FNIS, use Pandora or Nemesis instead. While some older mods may still list FNIS as a requirement, both Pandora and Nemesis have backwards compatibility with FNIS mods.
 
 **Remove all traces of FNIS and of its output, and move on to Pandora or Nemesis**
 

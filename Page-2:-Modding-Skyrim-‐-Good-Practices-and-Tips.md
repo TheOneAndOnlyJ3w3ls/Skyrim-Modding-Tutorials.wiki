@@ -36,6 +36,9 @@ Here is an explanation for which plugins can be ESLified: https://www.youtube.co
 Read this guide on nexus on the matter:
 https://www.nexusmods.com/skyrimspecialedition/mods/21618
 
+### 3.1 ESLifier
+ESLifier is the single best tool available at the present. The tool allows finding ESL flaggable mods, compact FormIDs and patch ALL dependent plugins/files automatically.
+Here is the nexus link: [ESLifier](https://www.nexusmods.com/skyrimspecialedition/mods/145168)
 
 ### 3.1 Ruddy88's ESLify
 This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 

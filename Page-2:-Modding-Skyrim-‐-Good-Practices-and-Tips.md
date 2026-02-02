@@ -63,11 +63,9 @@ Here are instructions on how to install it: [Tutorial: How to setup Nemesis prop
 
 
 ## 5. ABOUT HDT-SMP
-Use Faster HDT-SMP (FSMP), not the original "HDT-SMP" mod. It is outdated, and fully replaced by FSMP. Older mods may list the old one as a requirement but don't worry, FSMP fully replaces it.
+Use [FSMP - Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339), not the original "HDT-SMP" mod. It is outdated, and fully replaced by FSMP. Older mods may list the old one as a requirement but don't worry, FSMP fully replaces it.
 
-However, a word of warning: using HDT-SMP will have an impact on your FPS, especially the more mods you install with SMP clothing or hair, and how many NPCs wear them around you.
-
-FSMP's download page is a little cluttered, but I would recommend getting version 1.50.9-rc1 or above (at the time of writing). This version has a significant improvement built-in, in that it will offload the calculations on another core than the main one Skyrim uses. This should help with performance in dense areas with high drawcalls on top.
+However, a word of warning: using HDT-SMP will have an impact on your FPS, especially the more mods you install with SMP clothing or hair, and how many NPCs wear them around you. There are settings you can tweak to improve performance, or use premade config files for better performance (FSMP's install file comes with one)
 
 
 ## 6. ABOUT DAR AND OAR

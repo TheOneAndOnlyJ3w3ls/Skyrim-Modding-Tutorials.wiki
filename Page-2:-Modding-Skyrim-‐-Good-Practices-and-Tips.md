@@ -23,25 +23,23 @@ Do note that all 'coc' codes work, not just riverwood.
 
 
 ## 3. Do not merge, ESLify
-Avoid merging plugins. This is an old practice, and should only be used in extreme cases (massive amount of mods, in the several thousands) and only with mods you know won't ever update and don't have any dependency.
+Avoid merging plugins. This is an old practice, and should only be used in extreme cases (massive amount of mods, in the several thousands) and only with mods you know won't ever update and don't have any dependency. 
 
-Instead, use the process of ESLifying (flagging ESP files as ESL), so that they do not count towards the max of 254 ESP+ESM (you can have up to 4096 ESL plugins if I am not mistaken).
+The game allows 254 full plugins (= not flagged ESL), and 4096 light plugins (= ESL flagged files). This number is very high, so the need for merging should only really become an option when you reach around 5000-6000 mods installed.
 
-Do note that not all plugins should be flagged ESL.
+Instead, use the process known as ESLifying (flagging ESP files as ESL), so that they do not count towards the max of 254 ESP+ESM (you can have up to 4096 ESL plugins if I am not mistaken).
 
-Have a read here: https://www.nexusmods.com/skyrimspecialedition/articles/4514
+Do note that not all plugins should be flagged ESL. Only mods that contain less than 4096 entirely new records (overwrites of existing records do not count) can be flagged. Some mods must be compacted so that they fit in the allocated range allowed by ESL-flagged plugins.
 
-Here is an explanation for which plugins can be ESLified: https://www.youtube.com/watch?v=g_urrHrGQOY
+IMPORTANT NOTE: If a mod has new cells, you need the latest version of SSE Engine Fixes to flag it ESL. Otherwise there will be a bug
 
-Read this guide on nexus on the matter:
-https://www.nexusmods.com/skyrimspecialedition/mods/21618
 
 ### 3.1 ESLifier
 ESLifier is the single best tool available at the present. The tool allows finding ESL flaggable mods, compact FormIDs and patch ALL dependent plugins/files automatically.
 Here is the nexus link: [ESLifier](https://www.nexusmods.com/skyrimspecialedition/mods/145168)
 
 ### 3.1 Ruddy88's ESLify
-This is a utility that will automatically detect plugins that are suitable to be flagged as ESL 
+This is a utility that will automatically detect plugins that are suitable to be flagged as ESL. It is less powerful than ESLifier above, by far.
 
 Here is a great tutorial about Ruddy88's ESLify tool: https://www.youtube.com/watch?v=0jJ_sxCMw9E
 
@@ -49,15 +47,19 @@ Ruddy88's ESLify: https://www.nexusmods.com/skyrimspecialedition/mods/42211
 
 
 ### 3.2 ESLify Everything 
-DO NOT USE, the software is now flagged by pretty much all the antivirus software. 
+WARNING, DO NOT USE!!! The software is now flagged by pretty much all the antivirus software. 
 
 
-## 4. ABOUS FNIS AND NEMESIS
+## 4. ABOUS FNIS, NEMESIS AND PANDORA
+This is the main tool you'll use for animation and behaviour patching.
 Let's make it simple: don't use FNIS, use Nemesis instead. While some older mods may still list FNIS as a requirement, Nemesis has a way to have them work without any issue (other than for bestiality mods, which I do not condone).
 
-Remove all traces of FNIS and of its output, and move on to Nemesis.
+**Remove all traces of FNIS and of its output, and move on to Pandora or Nemesis**
 
-Here is how Nemesis should be installed: https://github.com/TheOneAndOnlyJ3w3ls/Nemesis-tutorial/wiki/How-to-setup-Nemesis-properly-in-MO2
+Pandora is more powerful than Nemesis and can handle creature behaviour natively. It is still also in active development so any bug or issue can be addressed. As an added bonus, it is also much faster and more efficient than Nemesis [Pandora's mod page](https://www.nexusmods.com/skyrimspecialedition/mods/133232)
+
+[Nemesis mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
+Here are instructions on how to install it: [Tutorial: How to setup Nemesis properly in MO2](https://github.com/TheOneAndOnlyJ3w3ls/Skyrim-Modding-Tutorials/wiki/Tutorial:-How-to-setup-Nemesis-properly-in-MO2)
 
 
 ## 5. ABOUT HDT-SMP

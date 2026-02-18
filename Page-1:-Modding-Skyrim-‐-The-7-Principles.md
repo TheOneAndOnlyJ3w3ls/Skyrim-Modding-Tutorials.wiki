@@ -251,7 +251,7 @@ Here are instructions on how to install it:
 ### 6.10 Wrye Bash
 Here is a full tutorial on the tool: https://stepmodifications.org/wiki/Guide:Wrye_Bash
 
-I would recommend using it mainly, even exclusively, for the leveled lists, if at all. If using Synthesis (see below), this tool is obsolete due to the existence of the Leveled List Resolver patcher
+I would recommend using it mainly, even exclusively, for the leveled lists, if at all. If using Synthesis (see above), this tool is obsolete due to the existence of the Leveled List Resolver patcher
 
 
 ### 6.11 Other noteworthy tools
@@ -259,7 +259,7 @@ I would recommend using it mainly, even exclusively, for the leveled lists, if a
 * [ESLifier](https://www.nexusmods.com/skyrimspecialedition/mods/145168): Can ESLify mods and all of the files that have dependencies on them in a single go
 * [Octagon](https://www.nexusmods.com/skyrimspecialedition/mods/28773): An alternative to CAO, with more fine controls
 * [NifSkope](https://github.com/niftools/nifskope/releases): Open and edit .NIF files
-* [Sniff](https://www.nexusmods.com/newvegas/mods/67829): A Fallout tool that works on Skyrim too, can perform some batch actions on meshes (change texture paths, renaming, optimizing/fixing flags)
+* [Sniff](https://www.nexusmods.com/newvegas/mods/67829): A powerful Fallout tool that works on Skyrim too, that can perform some very neat batch actions on meshes (change texture paths, renaming, optimizing/fixing flags)
 * [NIF Performance Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/169590): helps identify performance-heavy models that may impact your FPS, find missing textures, discover which NIFs use specific DDS files
 
 

@@ -54,7 +54,7 @@ These mods should be loaded early in your list, so that other mods may overwrite
 - [Save Unbaker](https://www.nexusmods.com/skyrimspecialedition/mods/85565)
 - [Auto Input Switch](https://www.nexusmods.com/skyrimspecialedition/mods/54309)
 - [Auto Audio Switch](https://www.nexusmods.com/skyrimspecialedition/mods/134404)
-- [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) _***Note: choose the minimal version during installation***_
+- [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) _***Note: choose the minimal version during installation***_. When using Pandora Behaviour Engine, **DO NOT TICK the "XPMSE Patch for Pandora"** (it is only for Basic or Extended versions)
 
 ## Nice to have bugfixes:
 - [Floating Ash Pile Fix](https://www.nexusmods.com/skyrimspecialedition/mods/63434)

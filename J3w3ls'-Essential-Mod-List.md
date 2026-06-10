@@ -78,7 +78,7 @@ These mods should be loaded early in your list, so that other mods may overwrite
 - [Naked Dead NPC Fix](https://www.nexusmods.com/skyrimspecialedition/mods/99024)
 - [Slaughterfish Fast Travel And Submersion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/129228)
 - [Unaggressive Dragon Priests Fix](https://www.nexusmods.com/skyrimspecialedition/mods/69026)
-- [Stuck on Screen Load Door Prompt Fix](https://www.nexusmods.com/skyrimspecialedition/mods/96531)
+- [Stuck on Screen Load Door Prompt Fix - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/179088)
 
 
 

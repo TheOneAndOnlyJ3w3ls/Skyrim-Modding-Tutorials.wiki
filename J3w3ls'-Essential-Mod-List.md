@@ -20,7 +20,7 @@
 ## Essential bugfixes: 
 - [Actor Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/32349)
 - [Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)
-- [LOD Unloading Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/61251)
+- [LOD Refresh Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/187070)
 - [Combat Music Fix NG Updated](https://www.nexusmods.com/skyrimspecialedition/mods/110459)
 - [Quest Journal Limit Bug Fixer](https://www.nexusmods.com/skyrimspecialedition/mods/56130)
 - [RemoveAllItems Freeze Fix](https://www.nexusmods.com/skyrimspecialedition/mods/90734)
@@ -37,6 +37,8 @@
 - [Neloth's Experimental Subject Quest (DLC2TTR4a) Fix](https://www.nexusmods.com/skyrimspecialedition/mods/64016)
 - [Beneath Bronze Waters Start Fix](https://www.nexusmods.com/skyrimspecialedition/mods/87760)
 - [Delphine Skyhaven Bugfix MQ203](https://www.nexusmods.com/skyrimspecialedition/mods/100595)
+- [Edmond's Ill Met By Moonlight - Vanilla Hung Quest Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88142)
+
 
 ## Essential Mesh Fixes:
 These mods should be loaded early in your list, so that other mods may overwrite them if needed
@@ -72,6 +74,7 @@ These mods should be loaded early in your list, so that other mods may overwrite
 - [Stamina of Steeds](https://www.nexusmods.com/skyrimspecialedition/mods/58742)
 - [Whirlwind Sprint Delayed Voice Fix - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/92799)
 - [Buy and Sell Torches - Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/96387)
+- [Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)
 - [World Encounter Noble Riding Horse Fix - WERoad02](https://www.nexusmods.com/skyrimspecialedition/mods/150951)
 - [Riften Temple Sconce Fix](https://www.nexusmods.com/skyrimspecialedition/mods/76169)
 - [Animated Static Reload Fix - NG](https://www.nexusmods.com/skyrimspecialedition/mods/69331)
